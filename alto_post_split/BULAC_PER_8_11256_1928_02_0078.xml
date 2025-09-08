@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0078.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="78" WIDTH="709" HEIGHT="1064" ID="PG_78">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="709" HEIGHT="1064">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="709" HEIGHT="1064" ID="TB_78">
+          <TextLine HPOS="40" VPOS="350" WIDTH="1" HEIGHT="12" STYLEREFS="TS_716">
+            <String HPOS="40" VPOS="350" WIDTH="1" HEIGHT="12" CONTENT="ư"/>
+            <SP HPOS="40" VPOS="350" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="42" VPOS="282" WIDTH="1" HEIGHT="12" STYLEREFS="TS_716">
+            <String HPOS="42" VPOS="282" WIDTH="1" HEIGHT="12" CONTENT="E"/>
+            <SP HPOS="42" VPOS="282" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="43" VPOS="250" WIDTH="0" HEIGHT="12" STYLEREFS="TS_717">
+            <String HPOS="43" VPOS="250" WIDTH="0" HEIGHT="12" CONTENT="sC"/>
+            <SP HPOS="43" VPOS="250" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="44" VPOS="221" WIDTH="1" HEIGHT="12" STYLEREFS="TS_718">
+            <String HPOS="44" VPOS="221" WIDTH="1" HEIGHT="12" CONTENT="2"/>
+            <SP HPOS="44" VPOS="221" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="46" VPOS="149" WIDTH="0" HEIGHT="12" STYLEREFS="TS_719">
+            <String HPOS="46" VPOS="149" WIDTH="0" HEIGHT="12" CONTENT="SS"/>
+            <SP HPOS="46" VPOS="149" WIDTH="0"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

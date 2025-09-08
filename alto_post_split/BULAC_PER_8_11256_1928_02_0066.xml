@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0066.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="66" WIDTH="719" HEIGHT="1058" ID="PG_66">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="719" HEIGHT="1058">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="719" HEIGHT="1058" ID="TB_66">
+          <TextLine HPOS="50" VPOS="335" WIDTH="2" HEIGHT="16" STYLEREFS="TS_607">
+            <String HPOS="50" VPOS="335" WIDTH="1" HEIGHT="16" CONTENT="PE"/>
+            <SP HPOS="51" VPOS="335" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="52" VPOS="464" WIDTH="0" HEIGHT="16" STYLEREFS="TS_608">
+            <String HPOS="52" VPOS="464" WIDTH="0" HEIGHT="16" CONTENT="#"/>
+            <SP HPOS="52" VPOS="464" WIDTH="0"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

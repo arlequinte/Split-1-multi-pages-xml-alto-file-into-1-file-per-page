@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0085.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="85" WIDTH="1708" HEIGHT="1083" ID="PG_85">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="1708" HEIGHT="1083">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="1708" HEIGHT="1083" ID="TB_85">
+          <TextLine HPOS="1071" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_754">
+            <String HPOS="1071" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="="/>
+            <SP HPOS="1071" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1066" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_755">
+            <String HPOS="1066" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="巳"/>
+            <SP HPOS="1066" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1060" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_755">
+            <String HPOS="1060" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="L"/>
+            <SP HPOS="1060" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1054" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_754">
+            <String HPOS="1054" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="œ"/>
+            <SP HPOS="1054" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1048" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_754">
+            <String HPOS="1048" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="&amp;"/>
+            <SP HPOS="1048" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1042" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_754">
+            <String HPOS="1042" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="&amp;"/>
+            <SP HPOS="1042" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1037" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_755">
+            <String HPOS="1037" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="”"/>
+            <SP HPOS="1037" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1031" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_755">
+            <String HPOS="1031" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="K"/>
+            <SP HPOS="1031" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1025" VPOS="446" WIDTH="0" HEIGHT="10" STYLEREFS="TS_756">
+            <String HPOS="1025" VPOS="446" WIDTH="0" HEIGHT="10" CONTENT="62"/>
+            <SP HPOS="1025" VPOS="446" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="1019" VPOS="447" WIDTH="0" HEIGHT="8" STYLEREFS="TS_754">
+            <String HPOS="1019" VPOS="447" WIDTH="0" HEIGHT="8" CONTENT="="/>
+            <SP HPOS="1019" VPOS="447" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="114" VPOS="255" WIDTH="0" HEIGHT="10" STYLEREFS="TS_757">
+            <String HPOS="114" VPOS="255" WIDTH="0" HEIGHT="10" CONTENT="一"/>
+            <SP HPOS="114" VPOS="255" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="114" VPOS="264" WIDTH="0" HEIGHT="10" STYLEREFS="TS_758">
+            <String HPOS="114" VPOS="264" WIDTH="0" HEIGHT="10" CONTENT="一"/>
+            <SP HPOS="114" VPOS="264" WIDTH="0"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

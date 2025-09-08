@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0074.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="74" WIDTH="818" HEIGHT="1068" ID="PG_74">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="818" HEIGHT="1068">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="818" HEIGHT="1068" ID="TB_74">
+          <TextLine HPOS="811" VPOS="1028" WIDTH="8" HEIGHT="14" STYLEREFS="TS_685">
+            <String HPOS="811" VPOS="1028" WIDTH="4" HEIGHT="14" CONTENT="一"/>
+            <SP HPOS="815" VPOS="1028" WIDTH="4"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

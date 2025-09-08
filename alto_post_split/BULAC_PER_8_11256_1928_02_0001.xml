@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0001.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="1" WIDTH="700" HEIGHT="1047" ID="PG_1">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="700" HEIGHT="1047">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="700" HEIGHT="1047" ID="TB_1">
+          <TextLine HPOS="50" VPOS="133" WIDTH="483" HEIGHT="219" STYLEREFS="TS_1">
+            <String HPOS="50" VPOS="133" WIDTH="48" HEIGHT="219" CONTENT="$"/>
+            <SP HPOS="98" VPOS="133" WIDTH="48"/>
+            <String HPOS="146" VPOS="133" WIDTH="338" HEIGHT="219" CONTENT="Buuere="/>
+            <SP HPOS="484" VPOS="133" WIDTH="48"/>
+          </TextLine>
+          <TextLine HPOS="77" VPOS="259" WIDTH="514" HEIGHT="294" STYLEREFS="TS_2">
+            <String HPOS="77" VPOS="259" WIDTH="257" HEIGHT="294" CONTENT="."/>
+            <SP HPOS="334" VPOS="259" WIDTH="257"/>
+          </TextLine>
+          <TextLine HPOS="71" VPOS="302" WIDTH="530" HEIGHT="294" STYLEREFS="TS_2">
+            <String HPOS="71" VPOS="302" WIDTH="133" HEIGHT="294" CONTENT="|"/>
+            <SP HPOS="203" VPOS="302" WIDTH="133"/>
+            <String HPOS="336" VPOS="302" WIDTH="133" HEIGHT="294" CONTENT="尖"/>
+            <SP HPOS="468" VPOS="302" WIDTH="133"/>
+          </TextLine>
+          <TextLine HPOS="65" VPOS="341" WIDTH="5" HEIGHT="22" STYLEREFS="TS_3">
+            <String HPOS="65" VPOS="341" WIDTH="3" HEIGHT="22" CONTENT="3"/>
+            <SP HPOS="67" VPOS="341" WIDTH="3"/>
+          </TextLine>
+          <TextLine HPOS="386" VPOS="539" WIDTH="81" HEIGHT="113" STYLEREFS="TS_4">
+            <String HPOS="386" VPOS="539" WIDTH="54" HEIGHT="113" CONTENT="VE"/>
+            <SP HPOS="440" VPOS="539" WIDTH="27"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

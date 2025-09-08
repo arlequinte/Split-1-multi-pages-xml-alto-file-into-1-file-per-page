@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0037.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="37" WIDTH="691" HEIGHT="1052" ID="PG_37">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="691" HEIGHT="1052">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="691" HEIGHT="1052" ID="TB_37">
+          <TextLine HPOS="230" VPOS="942" WIDTH="97" HEIGHT="22" STYLEREFS="TS_363">
+            <String HPOS="230" VPOS="942" WIDTH="38" HEIGHT="22" CONTENT="Général"/>
+            <SP HPOS="267" VPOS="942" WIDTH="5"/>
+            <String HPOS="273" VPOS="942" WIDTH="49" HEIGHT="22" CONTENT="Jullien)."/>
+            <SP HPOS="321" VPOS="942" WIDTH="5"/>
+          </TextLine>
+          <TextLine HPOS="192" VPOS="929" WIDTH="371" HEIGHT="18" STYLEREFS="TS_364">
+            <String HPOS="192" VPOS="929" WIDTH="47" HEIGHT="18" CONTENT="Audience"/>
+            <SP HPOS="239" VPOS="929" WIDTH="6"/>
+            <String HPOS="245" VPOS="929" WIDTH="41" HEIGHT="18" CONTENT="privée,"/>
+            <SP HPOS="286" VPOS="929" WIDTH="6"/>
+            <String HPOS="292" VPOS="929" WIDTH="18" HEIGHT="18" CONTENT="1er"/>
+            <SP HPOS="309" VPOS="929" WIDTH="6"/>
+            <String HPOS="315" VPOS="929" WIDTH="41" HEIGHT="18" CONTENT="Janvier"/>
+            <SP HPOS="356" VPOS="929" WIDTH="6"/>
+            <String HPOS="362" VPOS="929" WIDTH="35" HEIGHT="18" CONTENT="1886)."/>
+            <SP HPOS="398" VPOS="929" WIDTH="6"/>
+            <String HPOS="403" VPOS="929" WIDTH="41" HEIGHT="18" CONTENT="C’était"/>
+            <SP HPOS="445" VPOS="929" WIDTH="6"/>
+            <String HPOS="451" VPOS="929" WIDTH="12" HEIGHT="18" CONTENT="le"/>
+            <SP HPOS="462" VPOS="929" WIDTH="6"/>
+            <String HPOS="468" VPOS="929" WIDTH="59" HEIGHT="18" CONTENT="grand-père"/>
+            <SP HPOS="527" VPOS="929" WIDTH="6"/>
+            <String HPOS="533" VPOS="929" WIDTH="12" HEIGHT="18" CONTENT="de"/>
+            <SP HPOS="545" VPOS="929" WIDTH="6"/>
+            <String HPOS="551" VPOS="929" WIDTH="6" HEIGHT="18" CONTENT="-"/>
+            <SP HPOS="557" VPOS="929" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="73" VPOS="943" WIDTH="151" HEIGHT="18" STYLEREFS="TS_364">
+            <String HPOS="73" VPOS="943" WIDTH="46" HEIGHT="18" CONTENT="empereur"/>
+            <SP HPOS="119" VPOS="943" WIDTH="6"/>
+            <String HPOS="125" VPOS="943" WIDTH="41" HEIGHT="18" CONTENT="actuel."/>
+            <SP HPOS="165" VPOS="943" WIDTH="6"/>
+            <String HPOS="171" VPOS="943" WIDTH="29" HEIGHT="18" CONTENT="(Note"/>
+            <SP HPOS="200" VPOS="943" WIDTH="6"/>
+            <String HPOS="206" VPOS="943" WIDTH="12" HEIGHT="18" CONTENT="du"/>
+            <SP HPOS="218" VPOS="943" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="188" VPOS="927" WIDTH="2" HEIGHT="15" STYLEREFS="TS_365">
+            <String HPOS="188" VPOS="927" WIDTH="1" HEIGHT="15" CONTENT="7"/>
+            <SP HPOS="188" VPOS="927" WIDTH="1"/>
+            <String HPOS="189" VPOS="927" WIDTH="1" HEIGHT="15" CONTENT="("/>
+            <SP HPOS="189" VPOS="927" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="188" VPOS="936" WIDTH="2" HEIGHT="10" STYLEREFS="TS_365">
+            <String HPOS="188" VPOS="936" WIDTH="1" HEIGHT="10" CONTENT="\"/>
+            <SP HPOS="189" VPOS="936" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="149" VPOS="932" WIDTH="28" HEIGHT="12" STYLEREFS="TS_366">
+            <String HPOS="149" VPOS="932" WIDTH="22" HEIGHT="12" CONTENT="eme."/>
+            <SP HPOS="171" VPOS="932" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="548" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="548" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="="/>
+            <SP HPOS="548" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="543" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="543" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="="/>
+            <SP HPOS="543" VPOS="910" WIDTH="0"/>
+            <String HPOS="543" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="©"/>
+            <SP HPOS="543" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="530" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="530" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="志"/>
+            <SP HPOS="530" VPOS="910" WIDTH="0"/>
+            <String HPOS="530" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="9"/>
+            <SP HPOS="530" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="517" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_369">
+            <String HPOS="517" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="a"/>
+            <SP HPOS="517" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="507" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="507" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="E"/>
+            <SP HPOS="507" VPOS="910" WIDTH="0"/>
+            <String HPOS="507" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="="/>
+            <SP HPOS="507" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="478" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="478" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="t"/>
+            <SP HPOS="478" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="471" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="471" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="s"/>
+            <SP HPOS="471" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="464" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_369">
+            <String HPOS="464" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="="/>
+            <SP HPOS="464" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="450" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="450" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="="/>
+            <SP HPOS="450" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="440" VPOS="910" WIDTH="0" HEIGHT="15" STYLEREFS="TS_368">
+            <String HPOS="440" VPOS="910" WIDTH="0" HEIGHT="15" CONTENT="2"/>
+            <SP HPOS="440" VPOS="910" WIDTH="0"/>
+            <String HPOS="440" VPOS="910" WIDTH="0" HEIGHT="15" CONTENT="¬"/>
+            <SP HPOS="440" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="428" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="428" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="回"/>
+            <SP HPOS="428" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="422" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="422" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="&gt;"/>
+            <SP HPOS="422" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="416" VPOS="913" WIDTH="0" HEIGHT="6" STYLEREFS="TS_371">
+            <String HPOS="416" VPOS="913" WIDTH="0" HEIGHT="6" CONTENT="—"/>
+            <SP HPOS="416" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="398" VPOS="908" WIDTH="0" HEIGHT="16" STYLEREFS="TS_372">
+            <String HPOS="398" VPOS="908" WIDTH="0" HEIGHT="16" CONTENT="2"/>
+            <SP HPOS="398" VPOS="908" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="385" VPOS="906" WIDTH="0" HEIGHT="16" STYLEREFS="TS_373">
+            <String HPOS="385" VPOS="906" WIDTH="0" HEIGHT="16" CONTENT="吳"/>
+            <SP HPOS="385" VPOS="906" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="377" VPOS="907" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="377" VPOS="907" WIDTH="0" HEIGHT="14" CONTENT="沥"/>
+            <SP HPOS="377" VPOS="907" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="369" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="369" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="@"/>
+            <SP HPOS="369" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="363" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="363" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="K"/>
+            <SP HPOS="363" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="355" VPOS="907" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="355" VPOS="907" WIDTH="0" HEIGHT="14" CONTENT="É"/>
+            <SP HPOS="355" VPOS="907" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="338" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="338" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="="/>
+            <SP HPOS="338" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="333" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="333" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="G"/>
+            <SP HPOS="333" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="319" VPOS="911" WIDTH="0" HEIGHT="10" STYLEREFS="TS_374">
+            <String HPOS="319" VPOS="911" WIDTH="0" HEIGHT="10" CONTENT="9"/>
+            <SP HPOS="319" VPOS="911" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="312" VPOS="912" WIDTH="0" HEIGHT="12" STYLEREFS="TS_375">
+            <String HPOS="312" VPOS="912" WIDTH="0" HEIGHT="12" CONTENT="="/>
+            <SP HPOS="312" VPOS="912" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="304" VPOS="907" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="304" VPOS="907" WIDTH="0" HEIGHT="14" CONTENT="æ"/>
+            <SP HPOS="304" VPOS="907" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="293" VPOS="908" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="293" VPOS="908" WIDTH="0" HEIGHT="14" CONTENT="3"/>
+            <SP HPOS="293" VPOS="908" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="279" VPOS="913" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="279" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="v"/>
+            <SP HPOS="279" VPOS="913" WIDTH="0"/>
+            <String HPOS="279" VPOS="913" WIDTH="0" HEIGHT="10" CONTENT="吊"/>
+            <SP HPOS="279" VPOS="913" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="262" VPOS="905" WIDTH="0" HEIGHT="16" STYLEREFS="TS_373">
+            <String HPOS="262" VPOS="905" WIDTH="0" HEIGHT="16" CONTENT="="/>
+            <SP HPOS="262" VPOS="905" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="260" VPOS="909" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="260" VPOS="909" WIDTH="0" HEIGHT="14" CONTENT="S"/>
+            <SP HPOS="260" VPOS="909" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="248" VPOS="916" WIDTH="0" HEIGHT="6" STYLEREFS="TS_376">
+            <String HPOS="248" VPOS="916" WIDTH="0" HEIGHT="6" CONTENT="="/>
+            <SP HPOS="248" VPOS="916" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="231" VPOS="910" WIDTH="0" HEIGHT="14" STYLEREFS="TS_377">
+            <String HPOS="231" VPOS="910" WIDTH="0" HEIGHT="14" CONTENT="="/>
+            <SP HPOS="231" VPOS="910" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="223" VPOS="909" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="223" VPOS="909" WIDTH="0" HEIGHT="14" CONTENT="9"/>
+            <SP HPOS="223" VPOS="909" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="215" VPOS="906" WIDTH="0" HEIGHT="17" STYLEREFS="TS_370">
+            <String HPOS="215" VPOS="906" WIDTH="0" HEIGHT="17" CONTENT="忍"/>
+            <SP HPOS="215" VPOS="906" WIDTH="0"/>
+            <String HPOS="215" VPOS="906" WIDTH="0" HEIGHT="17" CONTENT="回"/>
+            <SP HPOS="215" VPOS="906" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="204" VPOS="912" WIDTH="0" HEIGHT="10" STYLEREFS="TS_367">
+            <String HPOS="204" VPOS="912" WIDTH="0" HEIGHT="10" CONTENT="蛇"/>
+            <SP HPOS="204" VPOS="912" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="197" VPOS="909" WIDTH="0" HEIGHT="14" STYLEREFS="TS_368">
+            <String HPOS="197" VPOS="909" WIDTH="0" HEIGHT="14" CONTENT="@"/>
+            <SP HPOS="197" VPOS="909" WIDTH="0"/>
+            <String HPOS="197" VPOS="909" WIDTH="0" HEIGHT="14" CONTENT="必"/>
+            <SP HPOS="197" VPOS="909" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="183" VPOS="906" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="183" VPOS="906" WIDTH="0" HEIGHT="14" CONTENT="©"/>
+            <SP HPOS="183" VPOS="906" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="174" VPOS="906" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="174" VPOS="906" WIDTH="0" HEIGHT="14" CONTENT="@"/>
+            <SP HPOS="174" VPOS="906" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="140" VPOS="903" WIDTH="0" HEIGHT="16" STYLEREFS="TS_373">
+            <String HPOS="140" VPOS="903" WIDTH="0" HEIGHT="16" CONTENT="="/>
+            <SP HPOS="140" VPOS="903" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="135" VPOS="905" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="135" VPOS="905" WIDTH="0" HEIGHT="14" CONTENT="="/>
+            <SP HPOS="135" VPOS="905" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="121" VPOS="903" WIDTH="0" HEIGHT="16" STYLEREFS="TS_373">
+            <String HPOS="121" VPOS="903" WIDTH="0" HEIGHT="16" CONTENT="5"/>
+            <SP HPOS="121" VPOS="903" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="106" VPOS="903" WIDTH="0" HEIGHT="14" STYLEREFS="TS_370">
+            <String HPOS="106" VPOS="903" WIDTH="0" HEIGHT="14" CONTENT="Ø"/>
+            <SP HPOS="106" VPOS="903" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="88" VPOS="927" WIDTH="52" HEIGHT="16" STYLEREFS="TS_378">
+            <String HPOS="88" VPOS="927" WIDTH="17" HEIGHT="16" CONTENT="nam"/>
+            <SP HPOS="105" VPOS="927" WIDTH="6"/>
+            <String HPOS="111" VPOS="927" WIDTH="23" HEIGHT="16" CONTENT="lui-"/>
+            <SP HPOS="134" VPOS="927" WIDTH="6"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

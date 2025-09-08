@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0077.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="77" WIDTH="695" HEIGHT="1060" ID="PG_77">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="695" HEIGHT="1060">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="695" HEIGHT="1060" ID="TB_77">
+          <TextLine HPOS="15" VPOS="858" WIDTH="1" HEIGHT="18" STYLEREFS="TS_715">
+            <String HPOS="15" VPOS="858" WIDTH="1" HEIGHT="18" CONTENT="|"/>
+            <SP HPOS="15" VPOS="858" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="858" WIDTH="417" HEIGHT="21" STYLEREFS="TS_715">
+            <String HPOS="104" VPOS="858" WIDTH="49" HEIGHT="21" CONTENT="PrancHE"/>
+            <SP HPOS="152" VPOS="858" WIDTH="7"/>
+            <String HPOS="159" VPOS="858" WIDTH="56" HEIGHT="21" CONTENT="CXXXVIII"/>
+            <SP HPOS="215" VPOS="858" WIDTH="7"/>
+            <String HPOS="222" VPOS="858" WIDTH="7" HEIGHT="21" CONTENT="—"/>
+            <SP HPOS="229" VPOS="858" WIDTH="7"/>
+            <String HPOS="236" VPOS="858" WIDTH="14" HEIGHT="21" CONTENT="S."/>
+            <SP HPOS="249" VPOS="858" WIDTH="7"/>
+            <String HPOS="256" VPOS="858" WIDTH="14" HEIGHT="21" CONTENT="E."/>
+            <SP HPOS="270" VPOS="858" WIDTH="7"/>
+            <String HPOS="277" VPOS="858" WIDTH="56" HEIGHT="21" CONTENT="Ưng-Huy,"/>
+            <SP HPOS="333" VPOS="858" WIDTH="7"/>
+            <String HPOS="340" VPOS="858" WIDTH="14" HEIGHT="21" CONTENT="en"/>
+            <SP HPOS="354" VPOS="858" WIDTH="7"/>
+            <String HPOS="361" VPOS="858" WIDTH="35" HEIGHT="21" CONTENT="1922,"/>
+            <SP HPOS="395" VPOS="858" WIDTH="7"/>
+            <String HPOS="402" VPOS="858" WIDTH="14" HEIGHT="21" CONTENT="un"/>
+            <SP HPOS="416" VPOS="858" WIDTH="7"/>
+            <String HPOS="423" VPOS="858" WIDTH="21" HEIGHT="21" CONTENT="peu"/>
+            <SP HPOS="444" VPOS="858" WIDTH="7"/>
+            <String HPOS="451" VPOS="858" WIDTH="35" HEIGHT="21" CONTENT="avant"/>
+            <SP HPOS="486" VPOS="858" WIDTH="7"/>
+            <String HPOS="493" VPOS="858" WIDTH="21" HEIGHT="21" CONTENT="son"/>
+            <SP HPOS="514" VPOS="858" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="15" VPOS="877" WIDTH="1" HEIGHT="18" STYLEREFS="TS_715">
+            <String HPOS="15" VPOS="877" WIDTH="1" HEIGHT="18" CONTENT="ˍ"/>
+            <SP HPOS="15" VPOS="877" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="254" VPOS="877" WIDTH="115" HEIGHT="18" STYLEREFS="TS_715">
+            <String HPOS="254" VPOS="877" WIDTH="35" HEIGHT="18" CONTENT="départ"/>
+            <SP HPOS="288" VPOS="877" WIDTH="6"/>
+            <String HPOS="294" VPOS="877" WIDTH="12" HEIGHT="18" CONTENT="en"/>
+            <SP HPOS="305" VPOS="877" WIDTH="6"/>
+            <String HPOS="311" VPOS="877" WIDTH="52" HEIGHT="18" CONTENT="retraite."/>
+            <SP HPOS="363" VPOS="877" WIDTH="6"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

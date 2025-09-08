@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0065.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="65" WIDTH="691" HEIGHT="1057" ID="PG_65">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="691" HEIGHT="1057">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="691" HEIGHT="1057" ID="TB_65">
+          <TextLine HPOS="568" VPOS="649" WIDTH="0" HEIGHT="18" STYLEREFS="TS_596">
+            <String HPOS="568" VPOS="649" WIDTH="0" HEIGHT="18" CONTENT="PLANCHE"/>
+            <SP HPOS="568" VPOS="649" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="568" VPOS="596" WIDTH="0" HEIGHT="18" STYLEREFS="TS_597">
+            <String HPOS="568" VPOS="596" WIDTH="0" HEIGHT="18" CONTENT="CXXXVI"/>
+            <SP HPOS="568" VPOS="596" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="568" VPOS="536" WIDTH="0" HEIGHT="18" STYLEREFS="TS_596">
+            <String HPOS="568" VPOS="536" WIDTH="0" HEIGHT="18" CONTENT="—"/>
+            <SP HPOS="568" VPOS="536" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="568" VPOS="518" WIDTH="0" HEIGHT="18" STYLEREFS="TS_596">
+            <String HPOS="568" VPOS="518" WIDTH="0" HEIGHT="18" CONTENT="Ensemble"/>
+            <SP HPOS="568" VPOS="518" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="568" VPOS="451" WIDTH="0" HEIGHT="18" STYLEREFS="TS_598">
+            <String HPOS="568" VPOS="451" WIDTH="0" HEIGHT="18" CONTENT="du"/>
+            <SP HPOS="568" VPOS="451" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="695" WIDTH="0" HEIGHT="18" STYLEREFS="TS_599">
+            <String HPOS="589" VPOS="695" WIDTH="0" HEIGHT="18" CONTENT="Vue"/>
+            <SP HPOS="589" VPOS="695" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="661" WIDTH="0" HEIGHT="18" STYLEREFS="TS_600">
+            <String HPOS="589" VPOS="661" WIDTH="0" HEIGHT="18" CONTENT="prise"/>
+            <SP HPOS="589" VPOS="661" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="621" WIDTH="0" HEIGHT="18" STYLEREFS="TS_598">
+            <String HPOS="589" VPOS="621" WIDTH="0" HEIGHT="18" CONTENT="du"/>
+            <SP HPOS="589" VPOS="621" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="598" WIDTH="0" HEIGHT="18" STYLEREFS="TS_600">
+            <String HPOS="589" VPOS="598" WIDTH="0" HEIGHT="18" CONTENT="point"/>
+            <SP HPOS="589" VPOS="598" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="558" WIDTH="0" HEIGHT="18" STYLEREFS="TS_601">
+            <String HPOS="589" VPOS="558" WIDTH="0" HEIGHT="18" CONTENT="le"/>
+            <SP HPOS="589" VPOS="558" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="537" WIDTH="0" HEIGHT="18" STYLEREFS="TS_600">
+            <String HPOS="589" VPOS="537" WIDTH="0" HEIGHT="18" CONTENT="plus"/>
+            <SP HPOS="589" VPOS="537" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="503" WIDTH="0" HEIGHT="18" STYLEREFS="TS_600">
+            <String HPOS="589" VPOS="503" WIDTH="0" HEIGHT="18" CONTENT="élevé"/>
+            <SP HPOS="589" VPOS="503" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="462" WIDTH="0" HEIGHT="18" STYLEREFS="TS_598">
+            <String HPOS="589" VPOS="462" WIDTH="0" HEIGHT="18" CONTENT="du"/>
+            <SP HPOS="589" VPOS="462" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="568" VPOS="426" WIDTH="0" HEIGHT="16" STYLEREFS="TS_602">
+            <String HPOS="568" VPOS="426" WIDTH="0" HEIGHT="16" CONTENT="Palais"/>
+            <SP HPOS="568" VPOS="426" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="437" WIDTH="0" HEIGHT="18" STYLEREFS="TS_603">
+            <String HPOS="589" VPOS="437" WIDTH="0" HEIGHT="18" CONTENT="Cavalier"/>
+            <SP HPOS="589" VPOS="437" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="568" VPOS="378" WIDTH="0" HEIGHT="18" STYLEREFS="TS_599">
+            <String HPOS="568" VPOS="378" WIDTH="0" HEIGHT="18" CONTENT="Impérial."/>
+            <SP HPOS="568" VPOS="378" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="383" WIDTH="0" HEIGHT="10" STYLEREFS="TS_604">
+            <String HPOS="589" VPOS="383" WIDTH="0" HEIGHT="10" CONTENT="de"/>
+            <SP HPOS="589" VPOS="383" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="359" WIDTH="0" HEIGHT="10" STYLEREFS="TS_605">
+            <String HPOS="589" VPOS="359" WIDTH="0" HEIGHT="10" CONTENT="la"/>
+            <SP HPOS="589" VPOS="359" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="589" VPOS="339" WIDTH="0" HEIGHT="10" STYLEREFS="TS_606">
+            <String HPOS="589" VPOS="339" WIDTH="0" HEIGHT="10" CONTENT="citadelle."/>
+            <SP HPOS="589" VPOS="339" WIDTH="0"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

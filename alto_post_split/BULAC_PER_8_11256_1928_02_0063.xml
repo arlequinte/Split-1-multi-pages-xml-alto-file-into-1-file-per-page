@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0063.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="63" WIDTH="682" HEIGHT="1060" ID="PG_63">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="682" HEIGHT="1060">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="682" HEIGHT="1060" ID="TB_63">
+          <TextLine HPOS="253" VPOS="662" WIDTH="1" HEIGHT="36" STYLEREFS="TS_573">
+            <String HPOS="253" VPOS="662" WIDTH="1" HEIGHT="36" CONTENT="C"/>
+            <SP HPOS="253" VPOS="662" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="254" VPOS="623" WIDTH="1" HEIGHT="36" STYLEREFS="TS_574">
+            <String HPOS="254" VPOS="623" WIDTH="1" HEIGHT="36" CONTENT="信`"/>
+            <SP HPOS="254" VPOS="623" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="255" VPOS="581" WIDTH="1" HEIGHT="36" STYLEREFS="TS_573">
+            <String HPOS="255" VPOS="581" WIDTH="1" HEIGHT="36" CONTENT="0"/>
+            <SP HPOS="255" VPOS="581" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="256" VPOS="534" WIDTH="0" HEIGHT="36" STYLEREFS="TS_575">
+            <String HPOS="256" VPOS="534" WIDTH="0" HEIGHT="36" CONTENT="借"/>
+            <SP HPOS="256" VPOS="534" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="256" VPOS="514" WIDTH="1" HEIGHT="36" STYLEREFS="TS_575">
+            <String HPOS="256" VPOS="514" WIDTH="0" HEIGHT="36" CONTENT="嗣"/>
+            <SP HPOS="256" VPOS="514" WIDTH="0"/>
+            <String HPOS="256" VPOS="514" WIDTH="0" HEIGHT="36" CONTENT="常"/>
+            <SP HPOS="256" VPOS="514" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="257" VPOS="472" WIDTH="0" HEIGHT="36" STYLEREFS="TS_577">
+            <String HPOS="257" VPOS="472" WIDTH="0" HEIGHT="36" CONTENT="贅"/>
+            <SP HPOS="257" VPOS="472" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="258" VPOS="439" WIDTH="3" HEIGHT="36" STYLEREFS="TS_578">
+            <String HPOS="258" VPOS="439" WIDTH="3" HEIGHT="36" CONTENT="菫/′﹏〝(′/ˊˊˊ'ˊˊ﹐﹛ˊˊ‵′"/>
+            <SP HPOS="260" VPOS="439" WIDTH="0"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

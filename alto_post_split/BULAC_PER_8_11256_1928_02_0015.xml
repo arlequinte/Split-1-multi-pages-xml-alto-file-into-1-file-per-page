@@ -1,0 +1,1123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>BULAC_PER_8_11256_1928_02_0015.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="TYPE_1" LABEL="line"/>
+    <OtherTag ID="TYPE_2" LABEL="text"/>
+  </Tags>
+  <Layout>
+    <Page PHYSICAL_IMG_NR="15" WIDTH="686" HEIGHT="1050" ID="PG_15">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="686" HEIGHT="1050">
+        <TextBlock HPOS="0" VPOS="0" WIDTH="686" HEIGHT="1050" ID="TB_15">
+          <TextLine HPOS="296" VPOS="67" WIDTH="14" HEIGHT="14" STYLEREFS="TS_92">
+            <String HPOS="296" VPOS="67" WIDTH="7" HEIGHT="14" CONTENT="一"/>
+            <SP HPOS="303" VPOS="67" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="325" VPOS="67" WIDTH="40" HEIGHT="14" STYLEREFS="TS_92">
+            <String HPOS="325" VPOS="67" WIDTH="20" HEIGHT="14" CONTENT="113"/>
+            <SP HPOS="345" VPOS="67" WIDTH="7"/>
+            <String HPOS="351" VPOS="67" WIDTH="7" HEIGHT="14" CONTENT="一"/>
+            <SP HPOS="358" VPOS="67" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="101" VPOS="105" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="101" VPOS="105" WIDTH="14" HEIGHT="20" CONTENT="où"/>
+            <SP HPOS="114" VPOS="105" WIDTH="7"/>
+            <String HPOS="121" VPOS="105" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="141" VPOS="105" WIDTH="7"/>
+            <String HPOS="148" VPOS="105" WIDTH="75" HEIGHT="20" CONTENT="ondulations"/>
+            <SP HPOS="223" VPOS="105" WIDTH="7"/>
+            <String HPOS="230" VPOS="105" WIDTH="48" HEIGHT="20" CONTENT="molles,"/>
+            <SP HPOS="277" VPOS="105" WIDTH="7"/>
+            <String HPOS="284" VPOS="105" WIDTH="7" HEIGHT="20" CONTENT="d"/>
+            <SP HPOS="291" VPOS="105" WIDTH="7"/>
+            <String HPOS="297" VPOS="105" WIDTH="34" HEIGHT="20" CONTENT="acces"/>
+            <SP HPOS="331" VPOS="105" WIDTH="7"/>
+            <String HPOS="338" VPOS="105" WIDTH="48" HEIGHT="20" CONTENT="facile,"/>
+            <SP HPOS="386" VPOS="105" WIDTH="7"/>
+            <String HPOS="393" VPOS="105" WIDTH="14" HEIGHT="20" CONTENT="ne"/>
+            <SP HPOS="406" VPOS="105" WIDTH="7"/>
+            <String HPOS="413" VPOS="105" WIDTH="27" HEIGHT="20" CONTENT="sont"/>
+            <SP HPOS="440" VPOS="105" WIDTH="7"/>
+            <String HPOS="447" VPOS="105" WIDTH="27" HEIGHT="20" CONTENT="plus"/>
+            <SP HPOS="474" VPOS="105" WIDTH="7"/>
+            <String HPOS="481" VPOS="105" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="488" VPOS="105" WIDTH="7"/>
+            <String HPOS="494" VPOS="105" WIDTH="20" HEIGHT="20" CONTENT="peu"/>
+            <SP HPOS="515" VPOS="105" WIDTH="7"/>
+            <String HPOS="522" VPOS="105" WIDTH="27" HEIGHT="20" CONTENT="près"/>
+            <SP HPOS="549" VPOS="105" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="100" VPOS="125" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="100" VPOS="125" WIDTH="59" HEIGHT="20" CONTENT="couvertes"/>
+            <SP HPOS="159" VPOS="125" WIDTH="7"/>
+            <String HPOS="166" VPOS="125" WIDTH="20" HEIGHT="20" CONTENT="que"/>
+            <SP HPOS="185" VPOS="125" WIDTH="7"/>
+            <String HPOS="192" VPOS="125" WIDTH="46" HEIGHT="20" CONTENT="d'herbe"/>
+            <SP HPOS="238" VPOS="125" WIDTH="7"/>
+            <String HPOS="245" VPOS="125" WIDTH="59" HEIGHT="20" CONTENT="paillotte"/>
+            <SP HPOS="304" VPOS="125" WIDTH="7"/>
+            <String HPOS="311" VPOS="125" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="324" VPOS="125" WIDTH="7"/>
+            <String HPOS="331" VPOS="125" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="344" VPOS="125" WIDTH="7"/>
+            <String HPOS="351" VPOS="125" WIDTH="106" HEIGHT="20" CONTENT="brousse-taillis,"/>
+            <SP HPOS="456" VPOS="125" WIDTH="7"/>
+            <String HPOS="463" VPOS="125" WIDTH="20" HEIGHT="20" CONTENT="ils"/>
+            <SP HPOS="483" VPOS="125" WIDTH="7"/>
+            <String HPOS="489" VPOS="125" WIDTH="33" HEIGHT="20" CONTENT="m’ont"/>
+            <SP HPOS="522" VPOS="125" WIDTH="7"/>
+            <String HPOS="529" VPOS="125" WIDTH="20" HEIGHT="20" CONTENT="été"/>
+            <SP HPOS="549" VPOS="125" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="100" VPOS="144" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="100" VPOS="144" WIDTH="51" HEIGHT="20" CONTENT="signalés"/>
+            <SP HPOS="151" VPOS="144" WIDTH="6"/>
+            <String HPOS="157" VPOS="144" WIDTH="26" HEIGHT="20" CONTENT="dans"/>
+            <SP HPOS="183" VPOS="144" WIDTH="6"/>
+            <String HPOS="189" VPOS="144" WIDTH="13" HEIGHT="20" CONTENT="le"/>
+            <SP HPOS="202" VPOS="144" WIDTH="6"/>
+            <String HPOS="209" VPOS="144" WIDTH="45" HEIGHT="20" CONTENT="secteur"/>
+            <SP HPOS="254" VPOS="144" WIDTH="6"/>
+            <String HPOS="260" VPOS="144" WIDTH="13" HEIGHT="20" CONTENT="du"/>
+            <SP HPOS="273" VPOS="144" WIDTH="6"/>
+            <String HPOS="279" VPOS="144" WIDTH="19" HEIGHT="20" CONTENT="lac"/>
+            <SP HPOS="299" VPOS="144" WIDTH="6"/>
+            <String HPOS="305" VPOS="144" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="318" VPOS="144" WIDTH="6"/>
+            <String HPOS="324" VPOS="144" WIDTH="26" HEIGHT="20" CONTENT="dans"/>
+            <SP HPOS="350" VPOS="144" WIDTH="6"/>
+            <String HPOS="356" VPOS="144" WIDTH="32" HEIGHT="20" CONTENT="toute"/>
+            <SP HPOS="389" VPOS="144" WIDTH="6"/>
+            <String HPOS="395" VPOS="144" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="408" VPOS="144" WIDTH="6"/>
+            <String HPOS="414" VPOS="144" WIDTH="39" HEIGHT="20" CONTENT="région"/>
+            <SP HPOS="453" VPOS="144" WIDTH="6"/>
+            <String HPOS="459" VPOS="144" WIDTH="71" HEIGHT="20" CONTENT="montagneuse"/>
+            <SP HPOS="530" VPOS="144" WIDTH="6"/>
+            <String HPOS="536" VPOS="144" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="549" VPOS="144" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="678" VPOS="144" WIDTH="3" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="678" VPOS="144" WIDTH="2" HEIGHT="20" CONTENT="|"/>
+            <SP HPOS="679" VPOS="144" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="101" VPOS="163" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="101" VPOS="163" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="113" VPOS="163" WIDTH="6"/>
+            <String HPOS="120" VPOS="163" WIDTH="58" HEIGHT="20" CONTENT="puissante"/>
+            <SP HPOS="178" VPOS="163" WIDTH="6"/>
+            <String HPOS="184" VPOS="163" WIDTH="39" HEIGHT="20" CONTENT="Chaîne"/>
+            <SP HPOS="223" VPOS="163" WIDTH="6"/>
+            <String HPOS="229" VPOS="163" WIDTH="77" HEIGHT="20" CONTENT="annamitique."/>
+            <SP HPOS="306" VPOS="163" WIDTH="6"/>
+            <String HPOS="312" VPOS="163" WIDTH="45" HEIGHT="20" CONTENT="Suivant"/>
+            <SP HPOS="357" VPOS="163" WIDTH="6"/>
+            <String HPOS="364" VPOS="163" WIDTH="19" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="383" VPOS="163" WIDTH="6"/>
+            <String HPOS="390" VPOS="163" WIDTH="77" HEIGHT="20" CONTENT="descriptions"/>
+            <SP HPOS="467" VPOS="163" WIDTH="6"/>
+            <String HPOS="473" VPOS="163" WIDTH="51" HEIGHT="20" CONTENT="locales,"/>
+            <SP HPOS="524" VPOS="163" WIDTH="6"/>
+            <String HPOS="531" VPOS="163" WIDTH="19" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="550" VPOS="163" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="678" VPOS="163" WIDTH="7" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="678" VPOS="163" WIDTH="4" HEIGHT="20" CONTENT="绯"/>
+            <SP HPOS="681" VPOS="163" WIDTH="4"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="182" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="182" WIDTH="8" HEIGHT="20" CONTENT="《"/>
+            <SP HPOS="109" VPOS="182" WIDTH="8"/>
+            <String HPOS="117" VPOS="182" WIDTH="46" HEIGHT="20" CONTENT="Hommes"/>
+            <SP HPOS="162" VPOS="182" WIDTH="8"/>
+            <String HPOS="170" VPOS="182" WIDTH="68" HEIGHT="20" CONTENT="sauvages»"/>
+            <SP HPOS="238" VPOS="182" WIDTH="8"/>
+            <String HPOS="246" VPOS="182" WIDTH="15" HEIGHT="20" CONTENT="du"/>
+            <SP HPOS="261" VPOS="182" WIDTH="8"/>
+            <String HPOS="268" VPOS="182" WIDTH="68" HEIGHT="20" CONTENT="Nam-Noung"/>
+            <SP HPOS="337" VPOS="182" WIDTH="8"/>
+            <String HPOS="344" VPOS="182" WIDTH="61" HEIGHT="20" CONTENT="seraient"/>
+            <SP HPOS="405" VPOS="182" WIDTH="8"/>
+            <String HPOS="412" VPOS="182" WIDTH="15" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="428" VPOS="182" WIDTH="8"/>
+            <String HPOS="435" VPOS="182" WIDTH="46" HEIGHT="20" CONTENT="petite"/>
+            <SP HPOS="481" VPOS="182" WIDTH="8"/>
+            <String HPOS="488" VPOS="182" WIDTH="46" HEIGHT="20" CONTENT="taille"/>
+            <SP HPOS="534" VPOS="182" WIDTH="8"/>
+            <String HPOS="541" VPOS="182" WIDTH="8" HEIGHT="20" CONTENT="—"/>
+            <SP HPOS="549" VPOS="182" WIDTH="8"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="202" WIDTH="454" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="202" WIDTH="6" HEIGHT="20" CONTENT="I"/>
+            <SP HPOS="110" VPOS="202" WIDTH="6"/>
+            <String HPOS="116" VPOS="202" WIDTH="13" HEIGHT="20" CONTENT="m."/>
+            <SP HPOS="129" VPOS="202" WIDTH="6"/>
+            <String HPOS="135" VPOS="202" WIDTH="13" HEIGHT="20" CONTENT="50"/>
+            <SP HPOS="148" VPOS="202" WIDTH="6"/>
+            <String HPOS="155" VPOS="202" WIDTH="45" HEIGHT="20" CONTENT="environ"/>
+            <SP HPOS="199" VPOS="202" WIDTH="6"/>
+            <String HPOS="206" VPOS="202" WIDTH="6" HEIGHT="20" CONTENT="一"/>
+            <SP HPOS="212" VPOS="202" WIDTH="6"/>
+            <String HPOS="219" VPOS="202" WIDTH="6" HEIGHT="20" CONTENT=";"/>
+            <SP HPOS="225" VPOS="202" WIDTH="6"/>
+            <String HPOS="231" VPOS="202" WIDTH="19" HEIGHT="20" CONTENT="une"/>
+            <SP HPOS="251" VPOS="202" WIDTH="6"/>
+            <String HPOS="257" VPOS="202" WIDTH="45" HEIGHT="20" CONTENT="épaisse"/>
+            <SP HPOS="302" VPOS="202" WIDTH="6"/>
+            <String HPOS="308" VPOS="202" WIDTH="38" HEIGHT="20" CONTENT="toison"/>
+            <SP HPOS="346" VPOS="202" WIDTH="6"/>
+            <String HPOS="353" VPOS="202" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="366" VPOS="202" WIDTH="6"/>
+            <String HPOS="372" VPOS="202" WIDTH="32" HEIGHT="20" CONTENT="poils"/>
+            <SP HPOS="404" VPOS="202" WIDTH="6"/>
+            <String HPOS="410" VPOS="202" WIDTH="26" HEIGHT="20" CONTENT="roux"/>
+            <SP HPOS="436" VPOS="202" WIDTH="6"/>
+            <String HPOS="442" VPOS="202" WIDTH="19" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="462" VPOS="202" WIDTH="6"/>
+            <String HPOS="468" VPOS="202" WIDTH="64" HEIGHT="20" CONTENT="couvrirait"/>
+            <SP HPOS="532" VPOS="202" WIDTH="6"/>
+            <String HPOS="538" VPOS="202" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="551" VPOS="202" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="202" WIDTH="4" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="682" VPOS="202" WIDTH="2" HEIGHT="20" CONTENT="¡"/>
+            <SP HPOS="684" VPOS="202" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="221" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="221" WIDTH="19" HEIGHT="20" CONTENT="ils"/>
+            <SP HPOS="120" VPOS="221" WIDTH="6"/>
+            <String HPOS="127" VPOS="221" WIDTH="88" HEIGHT="20" CONTENT="présenteraient"/>
+            <SP HPOS="215" VPOS="221" WIDTH="6"/>
+            <String HPOS="222" VPOS="221" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="234" VPOS="221" WIDTH="6"/>
+            <String HPOS="241" VPOS="221" WIDTH="25" HEIGHT="20" CONTENT="très"/>
+            <SP HPOS="266" VPOS="221" WIDTH="6"/>
+            <String HPOS="272" VPOS="221" WIDTH="51" HEIGHT="20" CONTENT="curieuse"/>
+            <SP HPOS="323" VPOS="221" WIDTH="6"/>
+            <String HPOS="329" VPOS="221" WIDTH="82" HEIGHT="20" CONTENT="particularité"/>
+            <SP HPOS="411" VPOS="221" WIDTH="6"/>
+            <String HPOS="417" VPOS="221" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="430" VPOS="221" WIDTH="6"/>
+            <String HPOS="436" VPOS="221" WIDTH="13" HEIGHT="20" CONTENT="ne"/>
+            <SP HPOS="449" VPOS="221" WIDTH="6"/>
+            <String HPOS="455" VPOS="221" WIDTH="51" HEIGHT="20" CONTENT="posséder"/>
+            <SP HPOS="506" VPOS="221" WIDTH="6"/>
+            <String HPOS="512" VPOS="221" WIDTH="38" HEIGHT="20" CONTENT="aucune"/>
+            <SP HPOS="550" VPOS="221" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="221" WIDTH="3" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="682" VPOS="221" WIDTH="2" HEIGHT="20" CONTENT="é"/>
+            <SP HPOS="683" VPOS="221" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="276" WIDTH="4" HEIGHT="34" STYLEREFS="TS_94">
+            <String HPOS="682" VPOS="276" WIDTH="2" HEIGHT="34" CONTENT="1"/>
+            <SP HPOS="684" VPOS="276" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="292" WIDTH="1" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="683" VPOS="292" WIDTH="1" HEIGHT="20" CONTENT="Ÿ"/>
+            <SP HPOS="683" VPOS="292" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="310" WIDTH="4" HEIGHT="43" STYLEREFS="TS_95">
+            <String HPOS="683" VPOS="310" WIDTH="2" HEIGHT="43" CONTENT="Ị"/>
+            <SP HPOS="685" VPOS="310" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="335" WIDTH="3" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="683" VPOS="335" WIDTH="2" HEIGHT="20" CONTENT="¡"/>
+            <SP HPOS="684" VPOS="335" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="240" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="240" WIDTH="78" HEIGHT="20" CONTENT="articulation"/>
+            <SP HPOS="180" VPOS="240" WIDTH="7"/>
+            <String HPOS="186" VPOS="240" WIDTH="13" HEIGHT="20" CONTENT="ni"/>
+            <SP HPOS="199" VPOS="240" WIDTH="7"/>
+            <String HPOS="206" VPOS="240" WIDTH="20" HEIGHT="20" CONTENT="aux"/>
+            <SP HPOS="225" VPOS="240" WIDTH="7"/>
+            <String HPOS="232" VPOS="240" WIDTH="26" HEIGHT="20" CONTENT="bras"/>
+            <SP HPOS="258" VPOS="240" WIDTH="7"/>
+            <String HPOS="264" VPOS="240" WIDTH="13" HEIGHT="20" CONTENT="ni"/>
+            <SP HPOS="277" VPOS="240" WIDTH="7"/>
+            <String HPOS="284" VPOS="240" WIDTH="20" HEIGHT="20" CONTENT="aux"/>
+            <SP HPOS="303" VPOS="240" WIDTH="7"/>
+            <String HPOS="310" VPOS="240" WIDTH="39" HEIGHT="20" CONTENT="jambes"/>
+            <SP HPOS="349" VPOS="240" WIDTH="7"/>
+            <String HPOS="355" VPOS="240" WIDTH="20" HEIGHT="20" CONTENT="qui"/>
+            <SP HPOS="375" VPOS="240" WIDTH="7"/>
+            <String HPOS="381" VPOS="240" WIDTH="52" HEIGHT="20" CONTENT="seraient"/>
+            <SP HPOS="433" VPOS="240" WIDTH="7"/>
+            <String HPOS="440" VPOS="240" WIDTH="33" HEIGHT="20" CONTENT="ainsi"/>
+            <SP HPOS="472" VPOS="240" WIDTH="7"/>
+            <String HPOS="479" VPOS="240" WIDTH="20" HEIGHT="20" CONTENT="des"/>
+            <SP HPOS="498" VPOS="240" WIDTH="7"/>
+            <String HPOS="505" VPOS="240" WIDTH="46" HEIGHT="20" CONTENT="membres"/>
+            <SP HPOS="550" VPOS="240" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="259" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="259" WIDTH="72" HEIGHT="20" CONTENT="entièrement"/>
+            <SP HPOS="173" VPOS="259" WIDTH="7"/>
+            <String HPOS="180" VPOS="259" WIDTH="52" HEIGHT="20" CONTENT="rigides."/>
+            <SP HPOS="232" VPOS="259" WIDTH="7"/>
+            <String HPOS="238" VPOS="259" WIDTH="13" HEIGHT="20" CONTENT="La"/>
+            <SP HPOS="251" VPOS="259" WIDTH="7"/>
+            <String HPOS="258" VPOS="259" WIDTH="39" HEIGHT="20" CONTENT="partie"/>
+            <SP HPOS="297" VPOS="259" WIDTH="7"/>
+            <String HPOS="303" VPOS="259" WIDTH="65" HEIGHT="20" CONTENT="antérieure"/>
+            <SP HPOS="369" VPOS="259" WIDTH="7"/>
+            <String HPOS="375" VPOS="259" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="388" VPOS="259" WIDTH="7"/>
+            <String HPOS="395" VPOS="259" WIDTH="78" HEIGHT="20" CONTENT="l’avant-bras"/>
+            <SP HPOS="473" VPOS="259" WIDTH="7"/>
+            <String HPOS="479" VPOS="259" WIDTH="46" HEIGHT="20" CONTENT="serait,"/>
+            <SP HPOS="525" VPOS="259" WIDTH="7"/>
+            <String HPOS="531" VPOS="259" WIDTH="20" HEIGHT="20" CONTENT="par"/>
+            <SP HPOS="551" VPOS="259" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="279" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="279" WIDTH="48" HEIGHT="20" CONTENT="contre,"/>
+            <SP HPOS="150" VPOS="279" WIDTH="7"/>
+            <String HPOS="157" VPOS="279" WIDTH="34" HEIGHT="20" CONTENT="munie"/>
+            <SP HPOS="191" VPOS="279" WIDTH="7"/>
+            <String HPOS="198" VPOS="279" WIDTH="7" HEIGHT="20" CONTENT="d"/>
+            <SP HPOS="205" VPOS="279" WIDTH="7"/>
+            <String HPOS="212" VPOS="279" WIDTH="21" HEIGHT="20" CONTENT="une"/>
+            <SP HPOS="232" VPOS="279" WIDTH="7"/>
+            <String HPOS="239" VPOS="279" WIDTH="62" HEIGHT="20" CONTENT="membrane,"/>
+            <SP HPOS="301" VPOS="279" WIDTH="7"/>
+            <String HPOS="308" VPOS="279" WIDTH="69" HEIGHT="20" CONTENT="tranchante"/>
+            <SP HPOS="377" VPOS="279" WIDTH="7"/>
+            <String HPOS="384" VPOS="279" WIDTH="34" HEIGHT="20" CONTENT="comme"/>
+            <SP HPOS="419" VPOS="279" WIDTH="7"/>
+            <String HPOS="426" VPOS="279" WIDTH="14" HEIGHT="20" CONTENT="un"/>
+            <SP HPOS="439" VPOS="279" WIDTH="7"/>
+            <String HPOS="446" VPOS="279" WIDTH="48" HEIGHT="20" CONTENT="couteau"/>
+            <SP HPOS="494" VPOS="279" WIDTH="7"/>
+            <String HPOS="501" VPOS="279" WIDTH="14" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="515" VPOS="279" WIDTH="7"/>
+            <String HPOS="522" VPOS="279" WIDTH="28" HEIGHT="20" CONTENT="dont"/>
+            <SP HPOS="550" VPOS="279" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="298" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="298" WIDTH="20" HEIGHT="20" CONTENT="ces"/>
+            <SP HPOS="121" VPOS="298" WIDTH="7"/>
+            <String HPOS="128" VPOS="298" WIDTH="33" HEIGHT="20" CONTENT="êtres"/>
+            <SP HPOS="161" VPOS="298" WIDTH="7"/>
+            <String HPOS="167" VPOS="298" WIDTH="13" HEIGHT="20" CONTENT="se"/>
+            <SP HPOS="181" VPOS="298" WIDTH="7"/>
+            <String HPOS="187" VPOS="298" WIDTH="73" HEIGHT="20" CONTENT="serviraient"/>
+            <SP HPOS="260" VPOS="298" WIDTH="7"/>
+            <String HPOS="266" VPOS="298" WIDTH="26" HEIGHT="20" CONTENT="pour"/>
+            <SP HPOS="293" VPOS="298" WIDTH="7"/>
+            <String HPOS="299" VPOS="298" WIDTH="40" HEIGHT="20" CONTENT="couper"/>
+            <SP HPOS="339" VPOS="298" WIDTH="7"/>
+            <String HPOS="345" VPOS="298" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="365" VPOS="298" WIDTH="7"/>
+            <String HPOS="372" VPOS="298" WIDTH="53" HEIGHT="20" CONTENT="arbustes"/>
+            <SP HPOS="425" VPOS="298" WIDTH="7"/>
+            <String HPOS="431" VPOS="298" WIDTH="40" HEIGHT="20" CONTENT="gênant"/>
+            <SP HPOS="471" VPOS="298" WIDTH="7"/>
+            <String HPOS="477" VPOS="298" WIDTH="26" HEIGHT="20" CONTENT="leur"/>
+            <SP HPOS="504" VPOS="298" WIDTH="7"/>
+            <String HPOS="510" VPOS="298" WIDTH="40" HEIGHT="20" CONTENT="marche"/>
+            <SP HPOS="550" VPOS="298" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="317" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="317" WIDTH="15" HEIGHT="20" CONTENT="en"/>
+            <SP HPOS="117" VPOS="317" WIDTH="7"/>
+            <String HPOS="125" VPOS="317" WIDTH="44" HEIGHT="20" CONTENT="forẻt."/>
+            <SP HPOS="169" VPOS="317" WIDTH="7"/>
+            <String HPOS="176" VPOS="317" WIDTH="15" HEIGHT="20" CONTENT="Ne"/>
+            <SP HPOS="191" VPOS="317" WIDTH="7"/>
+            <String HPOS="198" VPOS="317" WIDTH="51" HEIGHT="20" CONTENT="pouvant"/>
+            <SP HPOS="249" VPOS="317" WIDTH="7"/>
+            <String HPOS="257" VPOS="317" WIDTH="51" HEIGHT="20" CONTENT="grimper"/>
+            <SP HPOS="308" VPOS="317" WIDTH="7"/>
+            <String HPOS="315" VPOS="317" WIDTH="22" HEIGHT="20" CONTENT="aux"/>
+            <SP HPOS="337" VPOS="317" WIDTH="7"/>
+            <String HPOS="345" VPOS="317" WIDTH="51" HEIGHT="20" CONTENT="arbres,"/>
+            <SP HPOS="396" VPOS="317" WIDTH="7"/>
+            <String HPOS="403" VPOS="317" WIDTH="51" HEIGHT="20" CONTENT="puisque"/>
+            <SP HPOS="455" VPOS="317" WIDTH="7"/>
+            <String HPOS="462" VPOS="317" WIDTH="66" HEIGHT="20" CONTENT="dépourvus"/>
+            <SP HPOS="528" VPOS="317" WIDTH="7"/>
+            <String HPOS="535" VPOS="317" WIDTH="15" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="550" VPOS="317" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="102" VPOS="336" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="102" VPOS="336" WIDTH="41" HEIGHT="20" CONTENT="genoux"/>
+            <SP HPOS="142" VPOS="336" WIDTH="7"/>
+            <String HPOS="149" VPOS="336" WIDTH="14" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="163" VPOS="336" WIDTH="7"/>
+            <String HPOS="169" VPOS="336" WIDTH="14" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="183" VPOS="336" WIDTH="7"/>
+            <String HPOS="190" VPOS="336" WIDTH="48" HEIGHT="20" CONTENT="coudes,"/>
+            <SP HPOS="237" VPOS="336" WIDTH="7"/>
+            <String HPOS="244" VPOS="336" WIDTH="20" HEIGHT="20" CONTENT="ils"/>
+            <SP HPOS="264" VPOS="336" WIDTH="7"/>
+            <String HPOS="271" VPOS="336" WIDTH="48" HEIGHT="20" CONTENT="dorment"/>
+            <SP HPOS="319" VPOS="336" WIDTH="7"/>
+            <String HPOS="326" VPOS="336" WIDTH="48" HEIGHT="20" CONTENT="appuyés"/>
+            <SP HPOS="373" VPOS="336" WIDTH="7"/>
+            <String HPOS="380" VPOS="336" WIDTH="41" HEIGHT="20" CONTENT="contre"/>
+            <SP HPOS="421" VPOS="336" WIDTH="7"/>
+            <String HPOS="427" VPOS="336" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="448" VPOS="336" WIDTH="7"/>
+            <String HPOS="455" VPOS="336" WIDTH="48" HEIGHT="20" CONTENT="troncs."/>
+            <SP HPOS="502" VPOS="336" WIDTH="7"/>
+            <String HPOS="509" VPOS="336" WIDTH="20" HEIGHT="20" CONTENT="Ils"/>
+            <SP HPOS="529" VPOS="336" WIDTH="7"/>
+            <String HPOS="536" VPOS="336" WIDTH="14" HEIGHT="20" CONTENT="se"/>
+            <SP HPOS="550" VPOS="336" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="356" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="356" WIDTH="80" HEIGHT="20" CONTENT="nourriraient"/>
+            <SP HPOS="183" VPOS="356" WIDTH="7"/>
+            <String HPOS="189" VPOS="356" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="203" VPOS="356" WIDTH="7"/>
+            <String HPOS="210" VPOS="356" WIDTH="33" HEIGHT="20" CONTENT="tiges"/>
+            <SP HPOS="243" VPOS="356" WIDTH="7"/>
+            <String HPOS="250" VPOS="356" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="263" VPOS="356" WIDTH="7"/>
+            <String HPOS="270" VPOS="356" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="283" VPOS="356" WIDTH="7"/>
+            <String HPOS="290" VPOS="356" WIDTH="47" HEIGHT="20" CONTENT="racines"/>
+            <SP HPOS="337" VPOS="356" WIDTH="7"/>
+            <String HPOS="343" VPOS="356" WIDTH="74" HEIGHT="20" CONTENT="comestibles"/>
+            <SP HPOS="417" VPOS="356" WIDTH="7"/>
+            <String HPOS="424" VPOS="356" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="437" VPOS="356" WIDTH="7"/>
+            <String HPOS="444" VPOS="356" WIDTH="13" HEIGHT="20" CONTENT="ne"/>
+            <SP HPOS="457" VPOS="356" WIDTH="7"/>
+            <String HPOS="464" VPOS="356" WIDTH="60" HEIGHT="20" CONTENT="sauraient"/>
+            <SP HPOS="524" VPOS="356" WIDTH="7"/>
+            <String HPOS="531" VPOS="356" WIDTH="20" HEIGHT="20" CONTENT="pas"/>
+            <SP HPOS="551" VPOS="356" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="376" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="376" WIDTH="13" HEIGHT="20" CONTENT="se"/>
+            <SP HPOS="115" VPOS="376" WIDTH="6"/>
+            <String HPOS="121" VPOS="376" WIDTH="63" HEIGHT="20" CONTENT="construire"/>
+            <SP HPOS="185" VPOS="376" WIDTH="6"/>
+            <String HPOS="191" VPOS="376" WIDTH="51" HEIGHT="20" CONTENT="d'abris,"/>
+            <SP HPOS="242" VPOS="376" WIDTH="6"/>
+            <String HPOS="248" VPOS="376" WIDTH="25" HEIGHT="20" CONTENT="leur"/>
+            <SP HPOS="273" VPOS="376" WIDTH="6"/>
+            <String HPOS="279" VPOS="376" WIDTH="19" HEIGHT="20" CONTENT="vie"/>
+            <SP HPOS="298" VPOS="376" WIDTH="6"/>
+            <String HPOS="305" VPOS="376" WIDTH="32" HEIGHT="20" CONTENT="étant"/>
+            <SP HPOS="336" VPOS="376" WIDTH="6"/>
+            <String HPOS="343" VPOS="376" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="355" VPOS="376" WIDTH="6"/>
+            <String HPOS="362" VPOS="376" WIDTH="19" HEIGHT="20" CONTENT="vie"/>
+            <SP HPOS="381" VPOS="376" WIDTH="6"/>
+            <String HPOS="387" VPOS="376" WIDTH="38" HEIGHT="20" CONTENT="nomade"/>
+            <SP HPOS="425" VPOS="376" WIDTH="6"/>
+            <String HPOS="431" VPOS="376" WIDTH="19" HEIGHT="20" CONTENT="des"/>
+            <SP HPOS="450" VPOS="376" WIDTH="6"/>
+            <String HPOS="456" VPOS="376" WIDTH="38" HEIGHT="20" CONTENT="autres"/>
+            <SP HPOS="494" VPOS="376" WIDTH="6"/>
+            <String HPOS="501" VPOS="376" WIDTH="32" HEIGHT="20" CONTENT="bêtes"/>
+            <SP HPOS="532" VPOS="376" WIDTH="6"/>
+            <String HPOS="539" VPOS="376" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="551" VPOS="376" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="679" VPOS="376" WIDTH="4" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="679" VPOS="376" WIDTH="2" HEIGHT="20" CONTENT="j"/>
+            <SP HPOS="681" VPOS="376" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="394" WIDTH="454" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="394" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="116" VPOS="394" WIDTH="7"/>
+            <String HPOS="122" VPOS="394" WIDTH="39" HEIGHT="20" CONTENT="forêt."/>
+            <SP HPOS="162" VPOS="394" WIDTH="7"/>
+            <String HPOS="168" VPOS="394" WIDTH="66" HEIGHT="20" CONTENT="Autrefois,"/>
+            <SP HPOS="234" VPOS="394" WIDTH="7"/>
+            <String HPOS="241" VPOS="394" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="260" VPOS="394" WIDTH="7"/>
+            <String HPOS="267" VPOS="394" WIDTH="66" HEIGHT="20" CONTENT="villageois"/>
+            <SP HPOS="333" VPOS="394" WIDTH="7"/>
+            <String HPOS="339" VPOS="394" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="359" VPOS="394" WIDTH="7"/>
+            <String HPOS="366" VPOS="394" WIDTH="59" HEIGHT="20" CONTENT="forçaient"/>
+            <SP HPOS="425" VPOS="394" WIDTH="7"/>
+            <String HPOS="431" VPOS="394" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="438" VPOS="394" WIDTH="7"/>
+            <String HPOS="445" VPOS="394" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="458" VPOS="394" WIDTH="7"/>
+            <String HPOS="464" VPOS="394" WIDTH="39" HEIGHT="20" CONTENT="course"/>
+            <SP HPOS="504" VPOS="394" WIDTH="7"/>
+            <String HPOS="510" VPOS="394" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="524" VPOS="394" WIDTH="7"/>
+            <String HPOS="530" VPOS="394" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="550" VPOS="394" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="394" WIDTH="2" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="682" VPOS="394" WIDTH="1" HEIGHT="20" CONTENT="|"/>
+            <SP HPOS="683" VPOS="394" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="414" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="414" WIDTH="74" HEIGHT="20" CONTENT="mangeaient,"/>
+            <SP HPOS="176" VPOS="414" WIDTH="7"/>
+            <String HPOS="183" VPOS="414" WIDTH="27" HEIGHT="20" CONTENT="mais"/>
+            <SP HPOS="210" VPOS="414" WIDTH="7"/>
+            <String HPOS="216" VPOS="414" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="236" VPOS="414" WIDTH="7"/>
+            <String HPOS="243" VPOS="414" WIDTH="7" HEIGHT="20" CONTENT="«"/>
+            <SP HPOS="250" VPOS="414" WIDTH="7"/>
+            <String HPOS="256" VPOS="414" WIDTH="40" HEIGHT="20" CONTENT="Hommes"/>
+            <SP HPOS="297" VPOS="414" WIDTH="7"/>
+            <String HPOS="303" VPOS="414" WIDTH="54" HEIGHT="20" CONTENT="sauvages"/>
+            <SP HPOS="357" VPOS="414" WIDTH="7"/>
+            <String HPOS="363" VPOS="414" WIDTH="7" HEIGHT="20" CONTENT="»"/>
+            <SP HPOS="370" VPOS="414" WIDTH="7"/>
+            <String HPOS="377" VPOS="414" WIDTH="27" HEIGHT="20" CONTENT="sont"/>
+            <SP HPOS="404" VPOS="414" WIDTH="7"/>
+            <String HPOS="410" VPOS="414" WIDTH="47" HEIGHT="20" CONTENT="devenus"/>
+            <SP HPOS="457" VPOS="414" WIDTH="7"/>
+            <String HPOS="464" VPOS="414" WIDTH="27" HEIGHT="20" CONTENT="plus"/>
+            <SP HPOS="491" VPOS="414" WIDTH="7"/>
+            <String HPOS="497" VPOS="414" WIDTH="33" HEIGHT="20" CONTENT="rares"/>
+            <SP HPOS="531" VPOS="414" WIDTH="7"/>
+            <String HPOS="537" VPOS="414" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="551" VPOS="414" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="433" WIDTH="454" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="433" WIDTH="13" HEIGHT="20" CONTENT="on"/>
+            <SP HPOS="115" VPOS="433" WIDTH="6"/>
+            <String HPOS="122" VPOS="433" WIDTH="13" HEIGHT="20" CONTENT="ne"/>
+            <SP HPOS="135" VPOS="433" WIDTH="6"/>
+            <String HPOS="141" VPOS="433" WIDTH="19" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="161" VPOS="433" WIDTH="6"/>
+            <String HPOS="167" VPOS="433" WIDTH="58" HEIGHT="20" CONTENT="rencontre"/>
+            <SP HPOS="226" VPOS="433" WIDTH="6"/>
+            <String HPOS="232" VPOS="433" WIDTH="32" HEIGHT="20" CONTENT="plus."/>
+            <SP HPOS="265" VPOS="433" WIDTH="6"/>
+            <String HPOS="271" VPOS="433" WIDTH="58" HEIGHT="20" CONTENT="Toutefois"/>
+            <SP HPOS="330" VPOS="433" WIDTH="6"/>
+            <String HPOS="336" VPOS="433" WIDTH="26" HEIGHT="20" CONTENT="l’on"/>
+            <SP HPOS="362" VPOS="433" WIDTH="6"/>
+            <String HPOS="368" VPOS="433" WIDTH="32" HEIGHT="20" CONTENT="tombe"/>
+            <SP HPOS="401" VPOS="433" WIDTH="6"/>
+            <String HPOS="407" VPOS="433" WIDTH="39" HEIGHT="20" CONTENT="encore"/>
+            <SP HPOS="446" VPOS="433" WIDTH="6"/>
+            <String HPOS="453" VPOS="433" WIDTH="45" HEIGHT="20" CONTENT="parfois"/>
+            <SP HPOS="498" VPOS="433" WIDTH="6"/>
+            <String HPOS="505" VPOS="433" WIDTH="19" HEIGHT="20" CONTENT="sur"/>
+            <SP HPOS="524" VPOS="433" WIDTH="6"/>
+            <String HPOS="531" VPOS="433" WIDTH="19" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="550" VPOS="433" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="452" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="452" WIDTH="71" HEIGHT="20" CONTENT="empreintes"/>
+            <SP HPOS="174" VPOS="452" WIDTH="7"/>
+            <String HPOS="181" VPOS="452" WIDTH="36" HEIGHT="20" CONTENT="quils"/>
+            <SP HPOS="216" VPOS="452" WIDTH="7"/>
+            <String HPOS="223" VPOS="452" WIDTH="57" HEIGHT="20" CONTENT="laissent"/>
+            <SP HPOS="280" VPOS="452" WIDTH="7"/>
+            <String HPOS="287" VPOS="452" WIDTH="57" HEIGHT="20" CONTENT="derrière"/>
+            <SP HPOS="344" VPOS="452" WIDTH="7"/>
+            <String HPOS="351" VPOS="452" WIDTH="28" HEIGHT="20" CONTENT="eux;"/>
+            <SP HPOS="380" VPOS="452" WIDTH="7"/>
+            <String HPOS="387" VPOS="452" WIDTH="71" HEIGHT="20" CONTENT="semblables"/>
+            <SP HPOS="458" VPOS="452" WIDTH="7"/>
+            <String HPOS="465" VPOS="452" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="472" VPOS="452" WIDTH="7"/>
+            <String HPOS="479" VPOS="452" WIDTH="43" HEIGHT="20" CONTENT="celles"/>
+            <SP HPOS="522" VPOS="452" WIDTH="7"/>
+            <String HPOS="529" VPOS="452" WIDTH="21" HEIGHT="20" CONTENT="des"/>
+            <SP HPOS="550" VPOS="452" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="471" WIDTH="382" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="471" WIDTH="39" HEIGHT="20" CONTENT="autres"/>
+            <SP HPOS="141" VPOS="471" WIDTH="6"/>
+            <String HPOS="148" VPOS="471" WIDTH="45" HEIGHT="20" CONTENT="hommes,"/>
+            <SP HPOS="193" VPOS="471" WIDTH="6"/>
+            <String HPOS="200" VPOS="471" WIDTH="32" HEIGHT="20" CONTENT="elles"/>
+            <SP HPOS="232" VPOS="471" WIDTH="6"/>
+            <String HPOS="238" VPOS="471" WIDTH="26" HEIGHT="20" CONTENT="sont"/>
+            <SP HPOS="264" VPOS="471" WIDTH="6"/>
+            <String HPOS="271" VPOS="471" WIDTH="58" HEIGHT="20" CONTENT="néanmoins"/>
+            <SP HPOS="329" VPOS="471" WIDTH="6"/>
+            <String HPOS="336" VPOS="471" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="349" VPOS="471" WIDTH="6"/>
+            <String HPOS="355" VPOS="471" WIDTH="39" HEIGHT="20" CONTENT="taille"/>
+            <SP HPOS="394" VPOS="471" WIDTH="6"/>
+            <String HPOS="400" VPOS="471" WIDTH="26" HEIGHT="20" CONTENT="plus"/>
+            <SP HPOS="426" VPOS="471" WIDTH="6"/>
+            <String HPOS="433" VPOS="471" WIDTH="45" HEIGHT="20" CONTENT="petite."/>
+            <SP HPOS="478" VPOS="471" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="120" VPOS="490" WIDTH="439" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="120" VPOS="490" WIDTH="39" HEIGHT="20" CONTENT="«Cetie"/>
+            <SP HPOS="158" VPOS="490" WIDTH="6"/>
+            <String HPOS="165" VPOS="490" WIDTH="71" HEIGHT="20" CONTENT="description"/>
+            <SP HPOS="236" VPOS="490" WIDTH="6"/>
+            <String HPOS="242" VPOS="490" WIDTH="19" HEIGHT="20" CONTENT="des"/>
+            <SP HPOS="262" VPOS="490" WIDTH="6"/>
+            <String HPOS="268" VPOS="490" WIDTH="6" HEIGHT="20" CONTENT="«"/>
+            <SP HPOS="274" VPOS="490" WIDTH="6"/>
+            <String HPOS="281" VPOS="490" WIDTH="39" HEIGHT="20" CONTENT="Hommes"/>
+            <SP HPOS="320" VPOS="490" WIDTH="6"/>
+            <String HPOS="326" VPOS="490" WIDTH="52" HEIGHT="20" CONTENT="sauvages"/>
+            <SP HPOS="378" VPOS="490" WIDTH="6"/>
+            <String HPOS="384" VPOS="490" WIDTH="6" HEIGHT="20" CONTENT="»"/>
+            <SP HPOS="391" VPOS="490" WIDTH="6"/>
+            <String HPOS="397" VPOS="490" WIDTH="19" HEIGHT="20" CONTENT="est"/>
+            <SP HPOS="416" VPOS="490" WIDTH="6"/>
+            <String HPOS="423" VPOS="490" WIDTH="6" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="429" VPOS="490" WIDTH="6"/>
+            <String HPOS="436" VPOS="490" WIDTH="19" HEIGHT="20" CONTENT="peu"/>
+            <SP HPOS="455" VPOS="490" WIDTH="6"/>
+            <String HPOS="462" VPOS="490" WIDTH="26" HEIGHT="20" CONTENT="près"/>
+            <SP HPOS="487" VPOS="490" WIDTH="6"/>
+            <String HPOS="494" VPOS="490" WIDTH="58" HEIGHT="20" CONTENT="identique"/>
+            <SP HPOS="552" VPOS="490" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="103" VPOS="510" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="103" VPOS="510" WIDTH="27" HEIGHT="20" CONTENT="chez"/>
+            <SP HPOS="129" VPOS="510" WIDTH="7"/>
+            <String HPOS="136" VPOS="510" WIDTH="27" HEIGHT="20" CONTENT="tous"/>
+            <SP HPOS="163" VPOS="510" WIDTH="7"/>
+            <String HPOS="169" VPOS="510" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="189" VPOS="510" WIDTH="7"/>
+            <String HPOS="196" VPOS="510" WIDTH="67" HEIGHT="20" CONTENT="villageois"/>
+            <SP HPOS="263" VPOS="510" WIDTH="7"/>
+            <String HPOS="270" VPOS="510" WIDTH="47" HEIGHT="20" CONTENT="croyant"/>
+            <SP HPOS="317" VPOS="510" WIDTH="7"/>
+            <String HPOS="323" VPOS="510" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="330" VPOS="510" WIDTH="7"/>
+            <String HPOS="337" VPOS="510" WIDTH="27" HEIGHT="20" CONTENT="leur"/>
+            <SP HPOS="363" VPOS="510" WIDTH="7"/>
+            <String HPOS="370" VPOS="510" WIDTH="67" HEIGHT="20" CONTENT="existence,"/>
+            <SP HPOS="437" VPOS="510" WIDTH="7"/>
+            <String HPOS="444" VPOS="510" WIDTH="33" HEIGHT="20" CONTENT="aussi"/>
+            <SP HPOS="477" VPOS="510" WIDTH="7"/>
+            <String HPOS="484" VPOS="510" WIDTH="27" HEIGHT="20" CONTENT="bien"/>
+            <SP HPOS="511" VPOS="510" WIDTH="7"/>
+            <String HPOS="517" VPOS="510" WIDTH="13" HEIGHT="20" CONTENT="en"/>
+            <SP HPOS="531" VPOS="510" WIDTH="7"/>
+            <String HPOS="537" VPOS="510" WIDTH="13" HEIGHT="20" CONTENT="ce"/>
+            <SP HPOS="551" VPOS="510" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="510" WIDTH="3" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="683" VPOS="510" WIDTH="2" HEIGHT="20" CONTENT="|"/>
+            <SP HPOS="684" VPOS="510" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="529" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="529" WIDTH="57" HEIGHT="20" CONTENT="district"/>
+            <SP HPOS="160" VPOS="529" WIDTH="7"/>
+            <String HPOS="167" VPOS="529" WIDTH="43" HEIGHT="20" CONTENT="reculé"/>
+            <SP HPOS="210" VPOS="529" WIDTH="7"/>
+            <String HPOS="217" VPOS="529" WIDTH="14" HEIGHT="20" CONTENT="du"/>
+            <SP HPOS="231" VPOS="529" WIDTH="7"/>
+            <String HPOS="239" VPOS="529" WIDTH="64" HEIGHT="20" CONTENT="Nam-Noung"/>
+            <SP HPOS="303" VPOS="529" WIDTH="7"/>
+            <String HPOS="310" VPOS="529" WIDTH="36" HEIGHT="20" CONTENT="qu’au"/>
+            <SP HPOS="345" VPOS="529" WIDTH="7"/>
+            <String HPOS="352" VPOS="529" WIDTH="28" HEIGHT="20" CONTENT="cœur"/>
+            <SP HPOS="381" VPOS="529" WIDTH="7"/>
+            <String HPOS="388" VPOS="529" WIDTH="28" HEIGHT="20" CONTENT="même"/>
+            <SP HPOS="416" VPOS="529" WIDTH="7"/>
+            <String HPOS="423" VPOS="529" WIDTH="14" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="438" VPOS="529" WIDTH="7"/>
+            <String HPOS="445" VPOS="529" WIDTH="14" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="459" VPOS="529" WIDTH="7"/>
+            <String HPOS="466" VPOS="529" WIDTH="43" HEIGHT="20" CONTENT="Chaîne"/>
+            <SP HPOS="509" VPOS="529" WIDTH="7"/>
+            <String HPOS="516" VPOS="529" WIDTH="36" HEIGHT="20" CONTENT="anna-"/>
+            <SP HPOS="551" VPOS="529" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="529" WIDTH="4" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="682" VPOS="529" WIDTH="2" HEIGHT="20" CONTENT="ï"/>
+            <SP HPOS="684" VPOS="529" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="549" WIDTH="454" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="549" WIDTH="53" HEIGHT="20" CONTENT="mitique."/>
+            <SP HPOS="156" VPOS="549" WIDTH="7"/>
+            <String HPOS="163" VPOS="549" WIDTH="33" HEIGHT="20" CONTENT="Comme"/>
+            <SP HPOS="196" VPOS="549" WIDTH="7"/>
+            <String HPOS="202" VPOS="549" WIDTH="13" HEIGHT="20" CONTENT="je"/>
+            <SP HPOS="215" VPOS="549" WIDTH="7"/>
+            <String HPOS="222" VPOS="549" WIDTH="26" HEIGHT="20" CONTENT="l’ai"/>
+            <SP HPOS="248" VPOS="549" WIDTH="7"/>
+            <String HPOS="255" VPOS="549" WIDTH="20" HEIGHT="20" CONTENT="dit"/>
+            <SP HPOS="275" VPOS="549" WIDTH="7"/>
+            <String HPOS="281" VPOS="549" WIDTH="26" HEIGHT="20" CONTENT="plus"/>
+            <SP HPOS="307" VPOS="549" WIDTH="7"/>
+            <String HPOS="314" VPOS="549" WIDTH="33" HEIGHT="20" CONTENT="haut,"/>
+            <SP HPOS="347" VPOS="549" WIDTH="7"/>
+            <String HPOS="354" VPOS="549" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="373" VPOS="549" WIDTH="7"/>
+            <String HPOS="380" VPOS="549" WIDTH="26" HEIGHT="20" CONTENT="Radé"/>
+            <SP HPOS="406" VPOS="549" WIDTH="7"/>
+            <String HPOS="413" VPOS="549" WIDTH="13" HEIGHT="20" CONTENT="du"/>
+            <SP HPOS="426" VPOS="549" WIDTH="7"/>
+            <String HPOS="432" VPOS="549" WIDTH="39" HEIGHT="20" CONTENT="Darlac"/>
+            <SP HPOS="472" VPOS="549" WIDTH="7"/>
+            <String HPOS="479" VPOS="549" WIDTH="46" HEIGHT="20" CONTENT="central"/>
+            <SP HPOS="525" VPOS="549" WIDTH="7"/>
+            <String HPOS="531" VPOS="549" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="551" VPOS="549" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="684" VPOS="549" WIDTH="2" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="684" VPOS="549" WIDTH="1" HEIGHT="20" CONTENT="|"/>
+            <SP HPOS="685" VPOS="549" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="568" WIDTH="454" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="568" WIDTH="59" HEIGHT="20" CONTENT="ignorent"/>
+            <SP HPOS="162" VPOS="568" WIDTH="7"/>
+            <String HPOS="169" VPOS="568" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="177" VPOS="568" WIDTH="7"/>
+            <String HPOS="184" VPOS="568" WIDTH="22" HEIGHT="20" CONTENT="peu"/>
+            <SP HPOS="206" VPOS="568" WIDTH="7"/>
+            <String HPOS="213" VPOS="568" WIDTH="37" HEIGHT="20" CONTENT="près."/>
+            <SP HPOS="250" VPOS="568" WIDTH="7"/>
+            <String HPOS="257" VPOS="568" WIDTH="15" HEIGHT="20" CONTENT="Un"/>
+            <SP HPOS="272" VPOS="568" WIDTH="7"/>
+            <String HPOS="279" VPOS="568" WIDTH="51" HEIGHT="20" CONTENT="village"/>
+            <SP HPOS="331" VPOS="568" WIDTH="7"/>
+            <String HPOS="338" VPOS="568" WIDTH="15" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="352" VPOS="568" WIDTH="7"/>
+            <String HPOS="360" VPOS="568" WIDTH="15" HEIGHT="20" CONTENT="ce"/>
+            <SP HPOS="374" VPOS="568" WIDTH="7"/>
+            <String HPOS="382" VPOS="568" WIDTH="59" HEIGHT="20" CONTENT="plateau,"/>
+            <SP HPOS="440" VPOS="568" WIDTH="7"/>
+            <String HPOS="448" VPOS="568" WIDTH="73" HEIGHT="20" CONTENT="cependant,"/>
+            <SP HPOS="521" VPOS="568" WIDTH="7"/>
+            <String HPOS="528" VPOS="568" WIDTH="22" HEIGHT="20" CONTENT="non"/>
+            <SP HPOS="550" VPOS="568" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="568" WIDTH="4" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="682" VPOS="568" WIDTH="2" HEIGHT="20" CONTENT="J"/>
+            <SP HPOS="684" VPOS="568" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="587" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="587" WIDTH="66" HEIGHT="20" CONTENT="seulement"/>
+            <SP HPOS="170" VPOS="587" WIDTH="7"/>
+            <String HPOS="177" VPOS="587" WIDTH="22" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="199" VPOS="587" WIDTH="7"/>
+            <String HPOS="206" VPOS="587" WIDTH="59" HEIGHT="20" CONTENT="connaît,"/>
+            <SP HPOS="265" VPOS="587" WIDTH="7"/>
+            <String HPOS="272" VPOS="587" WIDTH="29" HEIGHT="20" CONTENT="mais"/>
+            <SP HPOS="302" VPOS="587" WIDTH="7"/>
+            <String HPOS="309" VPOS="587" WIDTH="44" HEIGHT="20" CONTENT="encore"/>
+            <SP HPOS="353" VPOS="587" WIDTH="7"/>
+            <String HPOS="360" VPOS="587" WIDTH="51" HEIGHT="20" CONTENT="prétend"/>
+            <SP HPOS="412" VPOS="587" WIDTH="7"/>
+            <String HPOS="419" VPOS="587" WIDTH="66" HEIGHT="20" CONTENT="descendre"/>
+            <SP HPOS="485" VPOS="587" WIDTH="7"/>
+            <String HPOS="492" VPOS="587" WIDTH="15" HEIGHT="20" CONTENT="en"/>
+            <SP HPOS="507" VPOS="587" WIDTH="7"/>
+            <String HPOS="514" VPOS="587" WIDTH="37" HEIGHT="20" CONTENT="ligne"/>
+            <SP HPOS="551" VPOS="587" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="680" VPOS="587" WIDTH="6" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="680" VPOS="587" WIDTH="3" HEIGHT="20" CONTENT="|"/>
+            <SP HPOS="683" VPOS="587" WIDTH="3"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="607" WIDTH="252" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="607" WIDTH="46" HEIGHT="20" CONTENT="directe"/>
+            <SP HPOS="150" VPOS="607" WIDTH="7"/>
+            <String HPOS="157" VPOS="607" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="170" VPOS="607" WIDTH="7"/>
+            <String HPOS="176" VPOS="607" WIDTH="27" HEIGHT="20" CONTENT="l’un"/>
+            <SP HPOS="203" VPOS="607" WIDTH="7"/>
+            <String HPOS="210" VPOS="607" WIDTH="40" HEIGHT="20" CONTENT="d’eux,"/>
+            <SP HPOS="249" VPOS="607" WIDTH="7"/>
+            <String HPOS="256" VPOS="607" WIDTH="33" HEIGHT="20" CONTENT="nommé"/>
+            <SP HPOS="289" VPOS="607" WIDTH="7"/>
+            <String HPOS="296" VPOS="607" WIDTH="40" HEIGHT="20" CONTENT="Kjhât."/>
+            <SP HPOS="336" VPOS="607" WIDTH="7"/>
+            <String HPOS="342" VPOS="607" WIDTH="7" HEIGHT="20" CONTENT="»"/>
+            <SP HPOS="349" VPOS="607" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="607" WIDTH="4" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="682" VPOS="607" WIDTH="2" HEIGHT="20" CONTENT="/"/>
+            <SP HPOS="684" VPOS="607" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="121" VPOS="625" WIDTH="438" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="121" VPOS="625" WIDTH="42" HEIGHT="20" CONTENT="《Notre"/>
+            <SP HPOS="163" VPOS="625" WIDTH="7"/>
+            <String HPOS="170" VPOS="625" WIDTH="49" HEIGHT="20" CONTENT="arrivée"/>
+            <SP HPOS="219" VPOS="625" WIDTH="7"/>
+            <String HPOS="226" VPOS="625" WIDTH="28" HEIGHT="20" CONTENT="chez"/>
+            <SP HPOS="255" VPOS="625" WIDTH="7"/>
+            <String HPOS="262" VPOS="625" WIDTH="21" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="283" VPOS="625" WIDTH="7"/>
+            <String HPOS="290" VPOS="625" WIDTH="42" HEIGHT="20" CONTENT="Bahnar"/>
+            <SP HPOS="332" VPOS="625" WIDTH="7"/>
+            <String HPOS="339" VPOS="625" WIDTH="21" HEIGHT="20" CONTENT="n’a"/>
+            <SP HPOS="361" VPOS="625" WIDTH="7"/>
+            <String HPOS="368" VPOS="625" WIDTH="21" HEIGHT="20" CONTENT="pas"/>
+            <SP HPOS="389" VPOS="625" WIDTH="7"/>
+            <String HPOS="396" VPOS="625" WIDTH="21" HEIGHT="20" CONTENT="été"/>
+            <SP HPOS="417" VPOS="625" WIDTH="7"/>
+            <String HPOS="424" VPOS="625" WIDTH="28" HEIGHT="20" CONTENT="sans"/>
+            <SP HPOS="453" VPOS="625" WIDTH="7"/>
+            <String HPOS="460" VPOS="625" WIDTH="35" HEIGHT="20" CONTENT="créer"/>
+            <SP HPOS="495" VPOS="625" WIDTH="7"/>
+            <String HPOS="502" VPOS="625" WIDTH="49" HEIGHT="20" CONTENT="quelque"/>
+            <SP HPOS="551" VPOS="625" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="645" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="645" WIDTH="60" HEIGHT="20" CONTENT="sensation"/>
+            <SP HPOS="164" VPOS="645" WIDTH="7"/>
+            <String HPOS="170" VPOS="645" WIDTH="7" HEIGHT="20" CONTENT=":"/>
+            <SP HPOS="177" VPOS="645" WIDTH="7"/>
+            <String HPOS="184" VPOS="645" WIDTH="20" HEIGHT="20" CONTENT="mes"/>
+            <SP HPOS="204" VPOS="645" WIDTH="7"/>
+            <String HPOS="211" VPOS="645" WIDTH="47" HEIGHT="20" CONTENT="cornacs"/>
+            <SP HPOS="257" VPOS="645" WIDTH="7"/>
+            <String HPOS="264" VPOS="645" WIDTH="33" HEIGHT="20" CONTENT="sont,"/>
+            <SP HPOS="298" VPOS="645" WIDTH="7"/>
+            <String HPOS="304" VPOS="645" WIDTH="13" HEIGHT="20" CONTENT="en"/>
+            <SP HPOS="318" VPOS="645" WIDTH="7"/>
+            <String HPOS="324" VPOS="645" WIDTH="40" HEIGHT="20" CONTENT="effet,"/>
+            <SP HPOS="364" VPOS="645" WIDTH="7"/>
+            <String HPOS="371" VPOS="645" WIDTH="47" HEIGHT="20" CONTENT="presque"/>
+            <SP HPOS="418" VPOS="645" WIDTH="7"/>
+            <String HPOS="425" VPOS="645" WIDTH="27" HEIGHT="20" CONTENT="tous"/>
+            <SP HPOS="451" VPOS="645" WIDTH="7"/>
+            <String HPOS="458" VPOS="645" WIDTH="33" HEIGHT="20" CONTENT="Mnong"/>
+            <SP HPOS="492" VPOS="645" WIDTH="7"/>
+            <String HPOS="498" VPOS="645" WIDTH="20" HEIGHT="20" CONTENT="et,"/>
+            <SP HPOS="518" VPOS="645" WIDTH="7"/>
+            <String HPOS="525" VPOS="645" WIDTH="27" HEIGHT="20" CONTENT="dans"/>
+            <SP HPOS="552" VPOS="645" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="665" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="665" WIDTH="33" HEIGHT="20" CONTENT="toute"/>
+            <SP HPOS="137" VPOS="665" WIDTH="7"/>
+            <String HPOS="143" VPOS="665" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="156" VPOS="665" WIDTH="7"/>
+            <String HPOS="163" VPOS="665" WIDTH="46" HEIGHT="20" CONTENT="région,"/>
+            <SP HPOS="209" VPOS="665" WIDTH="7"/>
+            <String HPOS="216" VPOS="665" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="236" VPOS="665" WIDTH="7"/>
+            <String HPOS="242" VPOS="665" WIDTH="59" HEIGHT="20" CONTENT="racontars"/>
+            <SP HPOS="302" VPOS="665" WIDTH="7"/>
+            <String HPOS="308" VPOS="665" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="328" VPOS="665" WIDTH="7"/>
+            <String HPOS="335" VPOS="665" WIDTH="26" HEIGHT="20" CONTENT="plus"/>
+            <SP HPOS="361" VPOS="665" WIDTH="7"/>
+            <String HPOS="368" VPOS="665" WIDTH="53" HEIGHT="20" CONTENT="fabuleux"/>
+            <SP HPOS="421" VPOS="665" WIDTH="7"/>
+            <String HPOS="427" VPOS="665" WIDTH="59" HEIGHT="20" CONTENT="circulent"/>
+            <SP HPOS="487" VPOS="665" WIDTH="7"/>
+            <String HPOS="493" VPOS="665" WIDTH="20" HEIGHT="20" CONTENT="sur"/>
+            <SP HPOS="513" VPOS="665" WIDTH="7"/>
+            <String HPOS="520" VPOS="665" WIDTH="33" HEIGHT="20" CONTENT="cette"/>
+            <SP HPOS="553" VPOS="665" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="684" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="684" WIDTH="61" HEIGHT="20" CONTENT="lointaine"/>
+            <SP HPOS="165" VPOS="684" WIDTH="7"/>
+            <String HPOS="171" VPOS="684" WIDTH="41" HEIGHT="20" CONTENT="tribu."/>
+            <SP HPOS="212" VPOS="684" WIDTH="7"/>
+            <String HPOS="219" VPOS="684" WIDTH="20" HEIGHT="20" CONTENT="Ils"/>
+            <SP HPOS="239" VPOS="684" WIDTH="7"/>
+            <String HPOS="246" VPOS="684" WIDTH="27" HEIGHT="20" CONTENT="sont"/>
+            <SP HPOS="273" VPOS="684" WIDTH="7"/>
+            <String HPOS="280" VPOS="684" WIDTH="48" HEIGHT="20" CONTENT="appelés"/>
+            <SP HPOS="328" VPOS="684" WIDTH="7"/>
+            <String HPOS="334" VPOS="684" WIDTH="20" HEIGHT="20" CONTENT="ici"/>
+            <SP HPOS="355" VPOS="684" WIDTH="7"/>
+            <String HPOS="362" VPOS="684" WIDTH="102" HEIGHT="20" CONTENT="Mnong-Cha-Ting,"/>
+            <SP HPOS="463" VPOS="684" WIDTH="7"/>
+            <String HPOS="470" VPOS="684" WIDTH="81" HEIGHT="20" CONTENT="c'est-à-dire"/>
+            <SP HPOS="552" VPOS="684" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="105" VPOS="703" WIDTH="454" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="105" VPOS="703" WIDTH="7" HEIGHT="20" CONTENT="«"/>
+            <SP HPOS="111" VPOS="703" WIDTH="7"/>
+            <String HPOS="118" VPOS="703" WIDTH="33" HEIGHT="20" CONTENT="Mnong"/>
+            <SP HPOS="151" VPOS="703" WIDTH="7"/>
+            <String HPOS="158" VPOS="703" WIDTH="53" HEIGHT="20" CONTENT="auxquels"/>
+            <SP HPOS="211" VPOS="703" WIDTH="7"/>
+            <String HPOS="218" VPOS="703" WIDTH="40" HEIGHT="20" CONTENT="pousse"/>
+            <SP HPOS="258" VPOS="703" WIDTH="7"/>
+            <String HPOS="265" VPOS="703" WIDTH="20" HEIGHT="20" CONTENT="une"/>
+            <SP HPOS="285" VPOS="703" WIDTH="7"/>
+            <String HPOS="291" VPOS="703" WIDTH="33" HEIGHT="20" CONTENT="queue"/>
+            <SP HPOS="325" VPOS="703" WIDTH="7"/>
+            <String HPOS="332" VPOS="703" WIDTH="7" HEIGHT="20" CONTENT="»"/>
+            <SP HPOS="338" VPOS="703" WIDTH="7"/>
+            <String HPOS="345" VPOS="703" WIDTH="7" HEIGHT="20" CONTENT=";"/>
+            <SP HPOS="352" VPOS="703" WIDTH="7"/>
+            <String HPOS="358" VPOS="703" WIDTH="27" HEIGHT="20" CONTENT="l’on"/>
+            <SP HPOS="385" VPOS="703" WIDTH="7"/>
+            <String HPOS="392" VPOS="703" WIDTH="40" HEIGHT="20" CONTENT="croit,"/>
+            <SP HPOS="432" VPOS="703" WIDTH="7"/>
+            <String HPOS="438" VPOS="703" WIDTH="13" HEIGHT="20" CONTENT="en"/>
+            <SP HPOS="452" VPOS="703" WIDTH="7"/>
+            <String HPOS="458" VPOS="703" WIDTH="40" HEIGHT="20" CONTENT="effet,"/>
+            <SP HPOS="498" VPOS="703" WIDTH="7"/>
+            <String HPOS="505" VPOS="703" WIDTH="20" HEIGHT="20" CONTENT="que"/>
+            <SP HPOS="525" VPOS="703" WIDTH="7"/>
+            <String HPOS="532" VPOS="703" WIDTH="20" HEIGHT="20" CONTENT="les"/>
+            <SP HPOS="552" VPOS="703" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="104" VPOS="723" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="104" VPOS="723" WIDTH="59" HEIGHT="20" CONTENT="individus"/>
+            <SP HPOS="162" VPOS="723" WIDTH="7"/>
+            <String HPOS="169" VPOS="723" WIDTH="13" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="182" VPOS="723" WIDTH="7"/>
+            <String HPOS="188" VPOS="723" WIDTH="33" HEIGHT="20" CONTENT="cette"/>
+            <SP HPOS="221" VPOS="723" WIDTH="7"/>
+            <String HPOS="227" VPOS="723" WIDTH="46" HEIGHT="20" CONTENT="famille"/>
+            <SP HPOS="273" VPOS="723" WIDTH="7"/>
+            <String HPOS="279" VPOS="723" WIDTH="59" HEIGHT="20" CONTENT="possèdent"/>
+            <SP HPOS="338" VPOS="723" WIDTH="7"/>
+            <String HPOS="345" VPOS="723" WIDTH="20" HEIGHT="20" CONTENT="une"/>
+            <SP HPOS="364" VPOS="723" WIDTH="7"/>
+            <String HPOS="371" VPOS="723" WIDTH="33" HEIGHT="20" CONTENT="queue"/>
+            <SP HPOS="403" VPOS="723" WIDTH="7"/>
+            <String HPOS="410" VPOS="723" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="423" VPOS="723" WIDTH="7"/>
+            <String HPOS="429" VPOS="723" WIDTH="26" HEIGHT="20" CONTENT="sont"/>
+            <SP HPOS="455" VPOS="723" WIDTH="7"/>
+            <String HPOS="462" VPOS="723" WIDTH="91" HEIGHT="20" CONTENT="anthropophages"/>
+            <SP HPOS="553" VPOS="723" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="105" VPOS="742" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="105" VPOS="742" WIDTH="21" HEIGHT="20" CONTENT="et,"/>
+            <SP HPOS="125" VPOS="742" WIDTH="7"/>
+            <String HPOS="132" VPOS="742" WIDTH="62" HEIGHT="20" CONTENT="lorsqu’un"/>
+            <SP HPOS="194" VPOS="742" WIDTH="7"/>
+            <String HPOS="201" VPOS="742" WIDTH="41" HEIGHT="20" CONTENT="Bahnar"/>
+            <SP HPOS="242" VPOS="742" WIDTH="7"/>
+            <String HPOS="249" VPOS="742" WIDTH="28" HEIGHT="20" CONTENT="veut"/>
+            <SP HPOS="277" VPOS="742" WIDTH="7"/>
+            <String HPOS="284" VPOS="742" WIDTH="55" HEIGHT="20" CONTENT="effrayer"/>
+            <SP HPOS="339" VPOS="742" WIDTH="7"/>
+            <String HPOS="346" VPOS="742" WIDTH="21" HEIGHT="20" CONTENT="son"/>
+            <SP HPOS="366" VPOS="742" WIDTH="7"/>
+            <String HPOS="373" VPOS="742" WIDTH="48" HEIGHT="20" CONTENT="enfant,"/>
+            <SP HPOS="422" VPOS="742" WIDTH="7"/>
+            <String HPOS="429" VPOS="742" WIDTH="14" HEIGHT="20" CONTENT="il"/>
+            <SP HPOS="442" VPOS="742" WIDTH="7"/>
+            <String HPOS="449" VPOS="742" WIDTH="14" HEIGHT="20" CONTENT="le"/>
+            <SP HPOS="463" VPOS="742" WIDTH="7"/>
+            <String HPOS="470" VPOS="742" WIDTH="41" HEIGHT="20" CONTENT="menace"/>
+            <SP HPOS="511" VPOS="742" WIDTH="7"/>
+            <String HPOS="518" VPOS="742" WIDTH="14" HEIGHT="20" CONTENT="de"/>
+            <SP HPOS="532" VPOS="742" WIDTH="7"/>
+            <String HPOS="539" VPOS="742" WIDTH="14" HEIGHT="20" CONTENT="le"/>
+            <SP HPOS="553" VPOS="742" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="105" VPOS="762" WIDTH="126" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="105" VPOS="762" WIDTH="42" HEIGHT="20" CONTENT="vendre"/>
+            <SP HPOS="147" VPOS="762" WIDTH="7"/>
+            <String HPOS="154" VPOS="762" WIDTH="21" HEIGHT="20" CONTENT="aux"/>
+            <SP HPOS="175" VPOS="762" WIDTH="7"/>
+            <String HPOS="182" VPOS="762" WIDTH="42" HEIGHT="20" CONTENT="Mnong."/>
+            <SP HPOS="224" VPOS="762" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="288" VPOS="762" WIDTH="1" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="288" VPOS="762" WIDTH="1" HEIGHT="20" CONTENT="2"/>
+            <SP HPOS="288" VPOS="762" WIDTH="1"/>
+          </TextLine>
+          <TextLine HPOS="120" VPOS="780" WIDTH="440" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="120" VPOS="780" WIDTH="41" HEIGHT="20" CONTENT="Aussi,"/>
+            <SP HPOS="160" VPOS="780" WIDTH="7"/>
+            <String HPOS="167" VPOS="780" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="174" VPOS="780" WIDTH="7"/>
+            <String HPOS="180" VPOS="780" WIDTH="34" HEIGHT="20" CONTENT="notre"/>
+            <SP HPOS="214" VPOS="780" WIDTH="7"/>
+            <String HPOS="221" VPOS="780" WIDTH="47" HEIGHT="20" CONTENT="arrivée"/>
+            <SP HPOS="268" VPOS="780" WIDTH="7"/>
+            <String HPOS="275" VPOS="780" WIDTH="7" HEIGHT="20" CONTENT="à"/>
+            <SP HPOS="282" VPOS="780" WIDTH="7"/>
+            <String HPOS="289" VPOS="780" WIDTH="20" HEIGHT="20" CONTENT="PI."/>
+            <SP HPOS="309" VPOS="780" WIDTH="7"/>
+            <String HPOS="316" VPOS="780" WIDTH="41" HEIGHT="20" CONTENT="Dedrop"/>
+            <SP HPOS="356" VPOS="780" WIDTH="7"/>
+            <String HPOS="363" VPOS="780" WIDTH="20" HEIGHT="20" CONTENT="(en"/>
+            <SP HPOS="384" VPOS="780" WIDTH="7"/>
+            <String HPOS="390" VPOS="780" WIDTH="61" HEIGHT="20" CONTENT="compagnie"/>
+            <SP HPOS="451" VPOS="780" WIDTH="7"/>
+            <String HPOS="458" VPOS="780" WIDTH="14" HEIGHT="20" CONTENT="du"/>
+            <SP HPOS="472" VPOS="780" WIDTH="7"/>
+            <String HPOS="478" VPOS="780" WIDTH="27" HEIGHT="20" CONTENT="Père"/>
+            <SP HPOS="505" VPOS="780" WIDTH="7"/>
+            <String HPOS="512" VPOS="780" WIDTH="41" HEIGHT="20" CONTENT="Kemlm)"/>
+            <SP HPOS="553" VPOS="780" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="105" VPOS="800" WIDTH="455" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="105" VPOS="800" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="118" VPOS="800" WIDTH="7"/>
+            <String HPOS="124" VPOS="800" WIDTH="59" HEIGHT="20" CONTENT="curiosité"/>
+            <SP HPOS="183" VPOS="800" WIDTH="7"/>
+            <String HPOS="189" VPOS="800" WIDTH="52" HEIGHT="20" CONTENT="est-elle"/>
+            <SP HPOS="241" VPOS="800" WIDTH="7"/>
+            <String HPOS="248" VPOS="800" WIDTH="46" HEIGHT="20" CONTENT="intense"/>
+            <SP HPOS="293" VPOS="800" WIDTH="7"/>
+            <String HPOS="300" VPOS="800" WIDTH="7" HEIGHT="20" CONTENT=";"/>
+            <SP HPOS="306" VPOS="800" WIDTH="7"/>
+            <String HPOS="313" VPOS="800" WIDTH="20" HEIGHT="20" CONTENT="mes"/>
+            <SP HPOS="332" VPOS="800" WIDTH="7"/>
+            <String HPOS="339" VPOS="800" WIDTH="26" HEIGHT="20" CONTENT="gens"/>
+            <SP HPOS="365" VPOS="800" WIDTH="7"/>
+            <String HPOS="371" VPOS="800" WIDTH="26" HEIGHT="20" CONTENT="sont"/>
+            <SP HPOS="397" VPOS="800" WIDTH="7"/>
+            <String HPOS="404" VPOS="800" WIDTH="39" HEIGHT="20" CONTENT="Mnong,"/>
+            <SP HPOS="443" VPOS="800" WIDTH="7"/>
+            <String HPOS="449" VPOS="800" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="462" VPOS="800" WIDTH="7"/>
+            <String HPOS="469" VPOS="800" WIDTH="52" HEIGHT="20" CONTENT="nouvelle"/>
+            <SP HPOS="521" VPOS="800" WIDTH="7"/>
+            <String HPOS="527" VPOS="800" WIDTH="26" HEIGHT="20" CONTENT="s’en"/>
+            <SP HPOS="553" VPOS="800" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="105" VPOS="819" WIDTH="456" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="105" VPOS="819" WIDTH="20" HEIGHT="20" CONTENT="est"/>
+            <SP HPOS="125" VPOS="819" WIDTH="7"/>
+            <String HPOS="131" VPOS="819" WIDTH="54" HEIGHT="20" CONTENT="répandue"/>
+            <SP HPOS="185" VPOS="819" WIDTH="7"/>
+            <String HPOS="192" VPOS="819" WIDTH="27" HEIGHT="20" CONTENT="avec"/>
+            <SP HPOS="218" VPOS="819" WIDTH="7"/>
+            <String HPOS="225" VPOS="819" WIDTH="13" HEIGHT="20" CONTENT="la"/>
+            <SP HPOS="239" VPOS="819" WIDTH="7"/>
+            <String HPOS="245" VPOS="819" WIDTH="54" HEIGHT="20" CONTENT="rapidité"/>
+            <SP HPOS="299" VPOS="819" WIDTH="7"/>
+            <String HPOS="306" VPOS="819" WIDTH="27" HEIGHT="20" CONTENT="d’un"/>
+            <SP HPOS="333" VPOS="819" WIDTH="7"/>
+            <String HPOS="339" VPOS="819" WIDTH="40" HEIGHT="20" CONTENT="éclair"/>
+            <SP HPOS="379" VPOS="819" WIDTH="7"/>
+            <String HPOS="386" VPOS="819" WIDTH="13" HEIGHT="20" CONTENT="et"/>
+            <SP HPOS="400" VPOS="819" WIDTH="7"/>
+            <String HPOS="406" VPOS="819" WIDTH="27" HEIGHT="20" CONTENT="l’on"/>
+            <SP HPOS="433" VPOS="819" WIDTH="7"/>
+            <String HPOS="440" VPOS="819" WIDTH="13" HEIGHT="20" CONTENT="se"/>
+            <SP HPOS="453" VPOS="819" WIDTH="7"/>
+            <String HPOS="460" VPOS="819" WIDTH="60" HEIGHT="20" CONTENT="précipite"/>
+            <SP HPOS="520" VPOS="819" WIDTH="7"/>
+            <String HPOS="527" VPOS="819" WIDTH="27" HEIGHT="20" CONTENT="pour"/>
+            <SP HPOS="554" VPOS="819" WIDTH="7"/>
+          </TextLine>
+          <TextLine HPOS="105" VPOS="839" WIDTH="56" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="105" VPOS="839" WIDTH="45" HEIGHT="20" CONTENT="VOIT"/>
+            <SP HPOS="149" VPOS="839" WIDTH="11"/>
+          </TextLine>
+          <TextLine HPOS="136" VPOS="839" WIDTH="220" HEIGHT="20" STYLEREFS="TS_93">
+            <String HPOS="136" VPOS="839" WIDTH="6" HEIGHT="20" CONTENT="S"/>
+            <SP HPOS="142" VPOS="839" WIDTH="6"/>
+            <String HPOS="148" VPOS="839" WIDTH="18" HEIGHT="20" CONTENT="1]s"/>
+            <SP HPOS="166" VPOS="839" WIDTH="6"/>
+            <String HPOS="172" VPOS="839" WIDTH="18" HEIGHT="20" CONTENT="ont"/>
+            <SP HPOS="191" VPOS="839" WIDTH="6"/>
+            <String HPOS="197" VPOS="839" WIDTH="49" HEIGHT="20" CONTENT="vraiment"/>
+            <SP HPOS="246" VPOS="839" WIDTH="6"/>
+            <String HPOS="252" VPOS="839" WIDTH="18" HEIGHT="20" CONTENT="une"/>
+            <SP HPOS="270" VPOS="839" WIDTH="6"/>
+            <String HPOS="276" VPOS="839" WIDTH="31" HEIGHT="20" CONTENT="queue"/>
+            <SP HPOS="307" VPOS="839" WIDTH="6"/>
+            <String HPOS="313" VPOS="839" WIDTH="6" HEIGHT="20" CONTENT="»"/>
+            <SP HPOS="319" VPOS="839" WIDTH="6"/>
+            <String HPOS="325" VPOS="839" WIDTH="24" HEIGHT="20" CONTENT="(1)."/>
+            <SP HPOS="349" VPOS="839" WIDTH="6"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="451" WIDTH="0" HEIGHT="10" STYLEREFS="TS_96">
+            <String HPOS="683" VPOS="451" WIDTH="0" HEIGHT="10" CONTENT="—"/>
+            <SP HPOS="683" VPOS="451" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="634" WIDTH="0" HEIGHT="10" STYLEREFS="TS_96">
+            <String HPOS="683" VPOS="634" WIDTH="0" HEIGHT="10" CONTENT="n"/>
+            <SP HPOS="683" VPOS="634" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="822" WIDTH="0" HEIGHT="10" STYLEREFS="TS_97">
+            <String HPOS="683" VPOS="822" WIDTH="0" HEIGHT="10" CONTENT="O"/>
+            <SP HPOS="683" VPOS="822" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="791" WIDTH="0" HEIGHT="10" STYLEREFS="TS_98">
+            <String HPOS="683" VPOS="791" WIDTH="0" HEIGHT="10" CONTENT="TO"/>
+            <SP HPOS="683" VPOS="791" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="775" WIDTH="0" HEIGHT="10" STYLEREFS="TS_99">
+            <String HPOS="683" VPOS="775" WIDTH="0" HEIGHT="10" CONTENT="Ư"/>
+            <SP HPOS="683" VPOS="775" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="756" WIDTH="0" HEIGHT="10" STYLEREFS="TS_100">
+            <String HPOS="683" VPOS="756" WIDTH="0" HEIGHT="10" CONTENT="NC"/>
+            <SP HPOS="683" VPOS="756" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="738" WIDTH="0" HEIGHT="10" STYLEREFS="TS_101">
+            <String HPOS="683" VPOS="738" WIDTH="0" HEIGHT="10" CONTENT="人"/>
+            <SP HPOS="683" VPOS="738" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="721" WIDTH="0" HEIGHT="10" STYLEREFS="TS_102">
+            <String HPOS="683" VPOS="721" WIDTH="0" HEIGHT="10" CONTENT="GI"/>
+            <SP HPOS="683" VPOS="721" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="672" WIDTH="0" HEIGHT="10" STYLEREFS="TS_100">
+            <String HPOS="682" VPOS="672" WIDTH="0" HEIGHT="10" CONTENT="HB"/>
+            <SP HPOS="682" VPOS="672" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="646" WIDTH="0" HEIGHT="10" STYLEREFS="TS_103">
+            <String HPOS="682" VPOS="646" WIDTH="0" HEIGHT="10" CONTENT="HH"/>
+            <SP HPOS="682" VPOS="646" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="895" WIDTH="0" HEIGHT="10" STYLEREFS="TS_104">
+            <String HPOS="682" VPOS="895" WIDTH="0" HEIGHT="10" CONTENT="Ô"/>
+            <SP HPOS="682" VPOS="895" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="880" WIDTH="0" HEIGHT="10" STYLEREFS="TS_103">
+            <String HPOS="682" VPOS="880" WIDTH="0" HEIGHT="10" CONTENT="I"/>
+            <SP HPOS="682" VPOS="880" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="682" VPOS="849" WIDTH="0" HEIGHT="10" STYLEREFS="TS_101">
+            <String HPOS="682" VPOS="849" WIDTH="0" HEIGHT="10" CONTENT="su"/>
+            <SP HPOS="682" VPOS="849" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="686" VPOS="939" WIDTH="0" HEIGHT="10" STYLEREFS="TS_105">
+            <String HPOS="686" VPOS="939" WIDTH="0" HEIGHT="10" CONTENT="C"/>
+            <SP HPOS="686" VPOS="939" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="686" VPOS="926" WIDTH="0" HEIGHT="10" STYLEREFS="TS_97">
+            <String HPOS="686" VPOS="926" WIDTH="0" HEIGHT="10" CONTENT="oom"/>
+            <SP HPOS="686" VPOS="926" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="686" VPOS="883" WIDTH="0" HEIGHT="10" STYLEREFS="TS_103">
+            <String HPOS="686" VPOS="883" WIDTH="0" HEIGHT="10" CONTENT="A"/>
+            <SP HPOS="686" VPOS="883" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="122" VPOS="878" WIDTH="181" HEIGHT="22" STYLEREFS="TS_106">
+            <String HPOS="122" VPOS="878" WIDTH="16" HEIGHT="22" CONTENT="(1)"/>
+            <SP HPOS="138" VPOS="878" WIDTH="5"/>
+            <String HPOS="143" VPOS="878" WIDTH="11" HEIGHT="22" CONTENT="H."/>
+            <SP HPOS="154" VPOS="878" WIDTH="5"/>
+            <String HPOS="160" VPOS="878" WIDTH="38" HEIGHT="22" CONTENT="Maître."/>
+            <SP HPOS="198" VPOS="878" WIDTH="5"/>
+            <String HPOS="204" VPOS="878" WIDTH="22" HEIGHT="22" CONTENT="Loc."/>
+            <SP HPOS="226" VPOS="878" WIDTH="5"/>
+            <String HPOS="231" VPOS="878" WIDTH="22" HEIGHT="22" CONTENT="cit."/>
+            <SP HPOS="253" VPOS="878" WIDTH="5"/>
+            <String HPOS="259" VPOS="878" WIDTH="11" HEIGHT="22" CONTENT="p."/>
+            <SP HPOS="270" VPOS="878" WIDTH="5"/>
+            <String HPOS="275" VPOS="878" WIDTH="22" HEIGHT="22" CONTENT="216."/>
+            <SP HPOS="297" VPOS="878" WIDTH="5"/>
+          </TextLine>
+          <TextLine HPOS="468" VPOS="878" WIDTH="3" HEIGHT="22" STYLEREFS="TS_106">
+            <String HPOS="468" VPOS="878" WIDTH="2" HEIGHT="22" CONTENT="”"/>
+            <SP HPOS="469" VPOS="878" WIDTH="2"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="988" WIDTH="0" HEIGHT="10" STYLEREFS="TS_97">
+            <String HPOS="683" VPOS="988" WIDTH="0" HEIGHT="10" CONTENT="一"/>
+            <SP HPOS="683" VPOS="988" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="683" VPOS="969" WIDTH="0" HEIGHT="10" STYLEREFS="TS_98">
+            <String HPOS="683" VPOS="969" WIDTH="0" HEIGHT="10" CONTENT="《"/>
+            <SP HPOS="683" VPOS="969" WIDTH="0"/>
+          </TextLine>
+          <TextLine HPOS="684" VPOS="959" WIDTH="0" HEIGHT="10" STYLEREFS="TS_107">
+            <String HPOS="684" VPOS="959" WIDTH="0" HEIGHT="10" CONTENT="﹣﹣"/>
+            <SP HPOS="684" VPOS="959" WIDTH="0"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

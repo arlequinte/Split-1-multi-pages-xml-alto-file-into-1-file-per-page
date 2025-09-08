@@ -1,11 +1,6 @@
 from lxml import etree as ET
 from lxml.builder import ElementMaker, E
 
-from PIL import Image
-from PIL.ExifTags import TAGS
-
-######## WARNING : dans ce cas présent, celui du Vieux Hué, exécuter ce script EN PREMIER ########
-
 def main():
 
     # Fichier à diviser
@@ -91,7 +86,7 @@ def create_newalto(page, nsmap):
                 textline.set(att, val)
                 
             # <String> & <SP>
-            # Grand problème: ces éléments doivent être ajoutés par alternance. 
+            # Grand problème: ces éléments doivent être ajoutés en alternance. 
             # Or parfois il n'y a pas autant de <String> que de <SP> ; heureusement, la différence n'est que de 1
             strings = line.findall("./String", nsmap)
             spaces = line.findall("./SP", nsmap)
